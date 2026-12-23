@@ -1,0 +1,2 @@
+4000 admissible draws (of 31622); (U) holds on both transitions and at the target; smallest target margin 3.4e-02; midpoint formula error 2e-15; S'=-cA error 7e-09
+ALL PASSED

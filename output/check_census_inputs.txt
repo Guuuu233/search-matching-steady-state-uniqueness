@@ -1,0 +1,6 @@
+couples (husband,wife): none,none 28799; none,BA 8273; BA,none 6446; BA,BA 19673; reported one-only total 14720
+men incl. widowed no BA 30562, BA 12512 (total column 43074)
+men excl. widowed no BA 27739, BA 11630 (total column 39370)
+women incl. widowed no BA 33162, BA 16089 (total column 49253)
+women excl. widowed no BA 24163, BA 13610 (total column 37775)
+women married in the last year: 2322727

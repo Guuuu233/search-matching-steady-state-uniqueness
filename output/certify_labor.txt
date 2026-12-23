@@ -1,0 +1,2 @@
+W/s between 11.842 and 19.357 ; matrix N positive definite up to W/s = 21.84
+VERIFIED

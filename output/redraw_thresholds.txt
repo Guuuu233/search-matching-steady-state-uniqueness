@@ -1,0 +1,7 @@
+r/delta 0 a <= 0.74
+r/delta 0.05 a <= 0.752
+r/delta 0.1 a <= 0.762
+r/delta 0.2 a <= 0.779
+r/delta 0.5 a <= 0.796
+r/delta 1 a <= 0.796
+r/delta 2 a <= 0.796

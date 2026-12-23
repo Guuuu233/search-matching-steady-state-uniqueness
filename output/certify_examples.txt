@@ -1,0 +1,25 @@
+1. constant-returns example, one population of 4 types, gamma=1/2, r=0, delta=1
+  steady state: rho=0.60381734, unmatched 6.45832%, by type ['0.61954771', '0.91773962', '0.77963693', '71.873795'] VERIFIED
+  steady state: rho=0.9102986, unmatched 4.283919%, by type ['0.66929842', '0.93787623', '0.83638235', '44.273626'] VERIFIED
+  steady state: rho=1.4542828, unmatched 2.681491%, by type ['0.70570095', '0.96302405', '0.87436863', '23.926012'] VERIFIED
+  the three boxes are disjoint                                                   VERIFIED
+  all thresholds positive; largest ln A at this steady state = 2.772478 < ln 16 = 2.7725887 VERIFIED
+  all thresholds positive; largest ln A at this steady state = 2.0838221 < ln 16 = 2.7725887 VERIFIED
+  all thresholds positive; largest ln A at this steady state = 1.5692494 < ln 16 = 2.7725887 VERIFIED
+  (a) scale by e^-462: every A_ij(T)<=1 for T>=0; ln(sigma)=467.0011.  (b) scale by 1/16 and cap at 1: sigma=16e^5.0011=2377.224
+  hazard ratio 4.9 < 5 = H*(1): (a) has a unique steady state for every rho under quadratic meetings (Cor. 1) VERIFIED
+  parameters agree with example_crs.json                                         VERIFIED
+2. 21 symmetric types, hazard 1 below 200 and 7 above, F=3, r/delta=.2, probabilities scaled by e^-4 and capped at 1 (T<=196)
+  k(99.9),k(100.05) < k(100.01),k(100.2): three steady states for rho*l/2.4 in (105312.23,107212.01) VERIFIED
+3. Pareto shocks A=min(1,c T^-22), gamma=.95, r=0, delta=1, two types on each side, quadratic meetings
+  steady state: unmatched ['6.524945', '54.35633', '0.6511898', '19.55019'] %    VERIFIED
+  with rho=870 every acceptance probability here is below one: max rho*A = 853.3127 VERIFIED
+     meetings per match life: X 184.3, Y 960.8
+  steady state: unmatched ['6.656443', '47.15964', '0.6364861', '7.640099'] %    VERIFIED
+  with rho=870 every acceptance probability here is below one: max rho*A = 865.2307 VERIFIED
+     meetings per match life: X 80.33, Y 856.8
+  steady state: unmatched ['6.316223', '90.2008', '0.6535692', '80.24675'] %     VERIFIED
+  with rho=870 every acceptance probability here is below one: max rho*A = 837.8605 VERIFIED
+     meetings per match life: X 712.4, Y 1489.0
+  the three boxes are disjoint                                                   VERIFIED
+ALL VERIFIED

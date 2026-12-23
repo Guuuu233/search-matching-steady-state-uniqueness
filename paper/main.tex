@@ -1,0 +1,476 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,booktabs}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=-1
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\title{When Is the Steady State of a Search-and-Matching Market Unique?}
+\author{Dawei Liu\\[2pt] \normalsize Shanxi Normal University}
+\date{Version 1.0.0, December 2026}
+\hypersetup{pdftitle={When Is the Steady State of a Search-and-Matching Market Unique?},pdfauthor={Dawei Liu}}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent In random-search matching markets with two-sided heterogeneity, acceptance decisions determine the composition of the unmatched pool, which in turn shapes acceptance decisions. We establish sufficient conditions for steady-state uniqueness in a transferable-utility model with match-specific shocks, exogenous separation and Nash bargaining with fixed weights. Suppose that meetings are quadratic, bargaining is symmetric, there is no discounting, and acceptance probabilities are smooth with nondecreasing hazard rates. Then the steady state is unique for every distribution of types and every meeting rate whenever the supremum of the hazard rates, within and across matches, is at most five times their infimum. For every ratio above $3+2\sqrt2\approx5.83$ we construct economies with at least three steady states, so log-concavity of the survival function alone does not ensure uniqueness. For logistic shocks of a common scale and quadratic meetings, we derive explicit bounds on net match output, also with positive discounting and unequal bargaining weights. Uniqueness under quadratic meetings need not carry over to constant-returns meeting technologies. We give additional sufficient conditions for these, and illustrate their use in a marriage-market model calibrated to U.S. data.
+
+\medskip\noindent\textbf{Keywords:} search and matching, steady state, uniqueness, multiple equilibria, sorting.\\
+\textbf{JEL codes:} C62, C78, D83, J12, J64.
+\end{abstract}
+\section{Introduction}\label{sec:1}
+
+Models in which heterogeneous agents search for partners are used to study unemployment, wages, sorting, marriage and divorce. Their steady states solve two systems at once. Given the pool of unmatched agents, reservation values determine which meetings turn into matches. Given which meetings turn into matches, flow balance determines the pool. Each half is well understood. In the model of \citet{ShimerSmith2000}, values are unique given the pool, and the pool is unique given acceptance \citep{LNT2020}. Steady states exist (\citealp{ShimerSmith2000,Manea2017}). But the two halves together need not have a unique solution. If high types expect good partners they are selective, low types stay in the pool, and meetings among high types become rarer or more frequent depending on the composition that results.
+
+Little is known about when this happens. \citet{LNT2020} leave the uniqueness of steady-state equilibrium open. \citet{ChadeKircher2023} describe uniqueness and multiplicity with ex ante heterogeneous agents as poorly understood, and \citet{LN2025} write that ``little is known about the conditions under which there is a unique steady-state equilibrium.'' Applied work proceeds with care: \citet{GJR2017} remark that their equilibrium ``is likely not unique'' and restart their algorithm from different values; \citet{BS2026} note that a model like theirs ``may have multiple equilibria,'' and the first version \citeyearpar{BS2024} adds that its claims apply to any steady state.
+
+We give conditions under which the steady state is unique in the transferable-utility model with match-specific shocks, the version used in most applications. Let $h$ be the hazard rate of acceptance for a pair, that is, the proportional fall in the probability of a match when the partners' joint outside option rises by one unit.
+
+\paragraph{Quadratic meetings.} Theorem~\ref{thm:1} gives a condition that can be checked pair by pair, given one common constant, under which the steady state is unique for all type distributions, all meeting rates and any number or continuum of types. For shocks with a nondecreasing hazard rate and symmetric bargaining, it holds if the supremum of the hazard rates is at most $H^*$ times their infimum; $H^*=5$ without discounting and $4.62$ when the discount rate is a fifth of the separation rate. For logistic shocks with a common scale $s$ and symmetric bargaining it becomes a bound on primitives: net output of every pair below $2.74\,s$, or $2.34\,s$ with the same discounting.
+
+\paragraph{Multiplicity.} For any ratio of hazard rates above $3+2\sqrt2$ we construct economies with at least three steady states. The shocks have a log-concave survival function. With ex ante identical agents this property implies uniqueness (Section~\ref{sec:4}; for nontransferable utility see \citealp{BurdettWright1998}). With heterogeneous agents it does not: what matters is how differently pairs respond to outside options, not the shape of each response.
+
+\paragraph{Constant returns to scale.} Quadratic meetings are analytically convenient but constant returns are the usual assumption in labor applications. \citet{LNT2020} show that the general case reduces to the quadratic case plus a monotonicity property of the quadratic branch. That property can fail: Proposition~\ref{pro:3} describes four types with exponential shocks whose steady state is unique for every quadratic meeting rate, and which has at least three steady states with meetings $\sigma\sqrt{UV}$. Theorem~\ref{thm:2} gives a condition under which the property holds, and Corollary~\ref{cor:3} turns it into a bound on the frequency of meetings that is generous when shocks are large. With logistic shocks, symmetric bargaining, equal masses and $r/\delta=0.2$, if no pair would match with probability above $0.7$ at zero outside options, the steady state is unique as long as agents have fewer than $14{,}900$ meetings per expected discounted match duration $1/(r+\delta)$.
+
+The economic content is that, with quadratic meetings, symmetric bargaining and nondecreasing hazard rates, several steady states can arise only if sensitivity to outside options differs substantially across matches. Dispersed match-specific shocks reduce that contrast.
+
+\paragraph{Related results.} \citet{BurdettWright1998} prove uniqueness with ex ante identical agents when the surplus function is log-concave. \citet[Proposition 4]{BurdettColes1997} give a condition on the distribution of types for a vertically differentiated market with nontransferable utility, constant returns and no match-specific shocks; \citet[Corollary 3]{LN2014} treat nontransferable utility when meetings are frequent and the stable matching is unique. Other uniqueness results shut down the feedback from the pool to acceptance. All pairs match with separable production in \citet{ART2026}, and in the asset market of \citet{HLW2022} the direction of trade does not depend on the distribution. \citet{ColesFrancesconi2019} hold the pool fixed by letting clones replace those who match. \citet{Lentz2010} obtains a unique steady state in a model of sorting by search intensity. Two-type examples of multiple steady states go back to \citet{Sattinger1995} and \citet{BurdettColes1997,BurdettColes1999}. When shocks are exponential with one common scale, the model is equivalent to a \citet{ChooSiow2006} type matching function; this is due to \citet[Theorems 4 and 6]{Peski2022}, see also \citet[footnote 2]{BonnetonSandmann2026}, and uniqueness with finitely many types then follows from \citet{CCGW2026}. The reason is that $S_{xy}$ is then a common multiple of $A_{xy}$, so flow balance expresses each type's value through its own singles rate, and matches between two types depend only on the singles of those two types. Their condition that matches must not increase with the singles of other types holds trivially. For other shocks this elimination is not available and the theorem does not apply directly.
+
+\section{Model}\label{sec:2}
+
+\paragraph{Types and meetings.} The two sides $X$ and $Y$ are measurable spaces with finite population measures $\ell_X$ and $\ell_Y$. Unmatched agents form measures $u_x=\hat u_x\,\ell_X(dx)$ and $u_y=\hat u_y\,\ell_Y(dy)$ with densities in $(0,1]$ and totals $U$ and $V$. Until Section~\ref{sec:5} meetings are quadratic: $x$ meets $y$ at rate $\rho\,u_y(dy)$. Matches end at rate $\delta>0$, agents discount at $r\ge0$, and Nash bargaining gives side $X$ the share $\gamma\in(0,1)$. Write $\gamma_x=\gamma$, $\gamma_y=1-\gamma$, $\varrho=1+r/\delta$ and $g=2\gamma-1$. The flow income of singles is normalized to zero by measuring output net of it.
+
+\paragraph{Acceptance and surplus.} Let $w_x,w_y\ge0$ be flow values of being unmatched. A match of $x$ and $y$ yields net flow output $f_{xy}+\zeta$, where the match-specific shock $\zeta$ is drawn once, when the two meet. They match if this exceeds the joint outside option $T=w_x+w_y$. The probability of a match is $A_{xy}(T)=\Pr(f_{xy}+\zeta\ge T)$ and the expected surplus is $S_{xy}(T)=E\max\{f_{xy}+\zeta-T,0\}=\int_T^\infty A_{xy}$. To cover redrawn shocks (Appendix~\ref{app:C}) we allow $S_{xy}'=-c_{xy}A_{xy}$ with $c_{xy}(T)>0$ bounded. Whenever we write $c=1$ we mean $S_{xy}(T)=\int_T^\infty A_{xy}$.
+
+\paragraph{Steady state.} A steady-state equilibrium is a pair $(\hat u,w)$ with, for all $x$ and symmetrically for all $y$,
+\begin{equation}(r+\delta)\,w_x=\rho\,\gamma_x\int S_{xy}(w_x+w_y)\,u_y(dy),\tag{V}\label{eq:V}\end{equation}
+\begin{equation}\delta(1-\hat u_x)=\rho\,\hat u_x\int A_{xy}(w_x+w_y)\,u_y(dy).\tag{F}\label{eq:F}\end{equation}
+
+For $r=0$ these are the conditions of the model in which agents maximize long-run average payoffs, and also the limit of \eqref{eq:V}--\eqref{eq:F} as $r\downarrow0$; $w_x$ is then the average payoff per unit of time.
+
+\paragraph{Sensitivity.} Define
+\[h=-\frac{A'}{A},\qquad m=\frac SA,\qquad k=hm .\]
+For $c=1$, $h$ is the hazard rate and $m$ the mean residual life of the shock at the threshold. The survival function is log-concave if and only if $h$ is nondecreasing, and then $k\le1$. (Log-concavity of the survival function is weaker than log-concavity of the density, which we never assume.)
+
+\paragraph{Regularity (R).} $A_{xy}(T)$, $S_{xy}(T)$ and $c_{xy}(T)$ are measurable in $(x,y)$ and $S\ge0$; $A$ is positive, nonincreasing and $C^1$ in $T\ge0$; $A_{xy}(0)$ and $S_{xy}(0)$ are bounded; and on every bounded interval of $T$, $A_{xy}'$ and $c_{xy}A_{xy}$ are bounded and equicontinuous in $T$, uniformly over pairs. (R) excludes shocks with bounded support, and the model of \citet{ShimerSmith2000} without match-specific shocks, where acceptance is zero or one.
+
+\paragraph{Condition (U).} There is $\nu>0$ such that for all pairs and all $T\ge0$, with $z=\nu h$,
+\[4z>k\qquad\text{and}\qquad \Big(\varrho-\frac c2+z\Big)^2\le(4z-k)\Big(\varrho-\frac{c^2g^2}{4k}\Big).\]
+For $\gamma=\tfrac12$ and $c=1$ the second part is $(\varrho-\frac12+z)^2\le\varrho(4z-k)$. In the proof $\nu$ is the weight on the flow equation relative to the value equation. It must be common to all pairs, because a type takes part in many of them; given $\nu$, the condition involves one pair at a time. It does not mention the distribution of types, their masses or the meeting rate.
+
+Suprema and infima below are taken over all pairs and, for functions of $T$, over $T\ge0$. Changing primitives on a null set of pairs does not affect \eqref{eq:V}--\eqref{eq:F} for almost every type. The conditions may therefore be imposed for almost every pair, with essential suprema and infima, if uniqueness is understood up to null sets of types.
+
+\section{Uniqueness with quadratic meetings}\label{sec:3}
+
+\begin{theorem}\label{thm:1}
+Under (R) and (U), for all population measures $\ell_X,\ell_Y$ and all $\rho>0$ there is exactly one steady-state equilibrium. It is continuously differentiable in $\rho$ in the supremum norm.
+\end{theorem}
+
+The idea is as follows. Perturb a steady state and let $v=d\ln\hat u$ and $p=dw$. The linearized value equation for $x$ carries the factor $(r+\delta)u_x/\gamma_x$ and the linearized flow equation the factor $\delta u_x$. Their ratio is the same for all types up to the bargaining share. Multiplying the value equation by $\gamma_xv_x$, the flow equation by $\nu v_x-\varrho p_x$, and summing over both sides, every term that refers to a single type through $p_xv_x$ cancels. What remains is
+\begin{equation}\nu\delta\sum\int \hat u\,v^2=\iint M\,\mathcal Q ,\tag{1}\label{eq:1}\end{equation}
+where $M$ is the flow of matches between $x$ and $y$ and $\mathcal Q$ is a quadratic form in the perturbations of that pair alone. Condition (U) says that $\mathcal Q\le0$. The left side is nonnegative, so $v=0$, and then $p=0$. The term on the left comes from singles leaving the pool; it is what makes a weak inequality in (U) enough. Hence no steady state is degenerate, whatever $\rho$ is. At $\rho=0$ there is one steady state, with everyone single, and it can be continued uniquely to any $\rho$. Appendix~\ref{app:A} gives the proof with uniform bounds for general type spaces.
+
+\begin{corollary}[hazard ratio]\label{cor:1}
+Let (R) hold, $\gamma=\frac12$, $c=1$, and let the hazard rates be nondecreasing in $T$ with $\underline h=\inf h>0$ and $\bar h=\sup h<\infty$. The steady state is unique if
+\[\frac{\bar h}{\underline h}\le H^*(\varrho)=\frac{2\varrho+1+2\sqrt\varrho}{2\varrho+1-2\sqrt\varrho}.\]
+\end{corollary}
+
+$H^*(1)=5$, $H^*(1.2)=4.62$, $H^*(1.5)=4.15$ and $H^*(2)=3.60$ (rounded down). With exponential shocks, $A_{xy}(T)=C_{xy}e^{-T/\theta_{xy}}$, the condition is $\sup\theta_{xy}\le H^*(\varrho)\inf\theta_{xy}$.
+
+\begin{corollary}[logistic shocks]\label{cor:2}
+Let $A_{xy}(T)=1/(1+e^{(T-f_{xy})/s})$, $c=1$ and $\gamma\in(0,1)$. Put $\nu_0=\varrho+\frac{1-g^2}2+\sqrt{(1-g^2)(\varrho-g^2/4)}$ and
+\[\varphi(\alpha)=\varrho\Big[4\nu_0(1-\alpha)+\frac{(1-\alpha)\ln(1-\alpha)}\alpha\Big]+\frac{g^2}4+\frac{\nu_0g^2\alpha}{\ln(1-\alpha)}-\Big(\varrho-\tfrac12+\nu_0(1-\alpha)\Big)^2 .\]
+Then $\varphi$ has a unique zero $\bar\alpha(\varrho,\gamma)$ in $(0,1)$, and the steady state is unique for all $\ell_X,\ell_Y,\rho$ if
+\[\sup_{x,y}f_{xy}<s\ln\frac{\bar\alpha}{1-\bar\alpha}.\]
+\end{corollary}
+
+\begin{table}[t]\centering
+\caption{Bounds for logistic shocks with quadratic meetings (rounded down)}\label{tab:logit}
+\begin{tabular}{lccccc}\toprule
+$r/\delta$ & 0 & 0.2 & 0.5 & 1 & 2\\\midrule
+$\bar\alpha$, $\gamma=.5$ & .939 & .912 & .875 & .822 & .740\\
+bound on $f/s$, $\gamma=.5$ & 2.74 & 2.34 & 1.95 & 1.53 & 1.04\\
+$\bar\alpha$, $\gamma=.3$ or $.7$ & .908 & .879 & .839 & .784 & .701\\\bottomrule
+\end{tabular}\end{table}
+
+Table~\ref{tab:logit} gives $\bar\alpha$ and the bound on $f/s$. $\bar\alpha$ bounds the \emph{static} acceptance probability $A_{xy}(0)$, the probability that a pair would match if neither partner had an outside option. Realized probabilities are lower.
+
+Applied models often use shocks for which (U) fails in the tails, such as normal shocks, whose hazard rate is unbounded. Condition (U) can then be checked at a computed equilibrium.
+
+\begin{proposition}[test at a computed equilibrium]\label{pro:1}
+Let $I_{xy}\subset[0,\infty)$ be uniformly bounded closed intervals with measurable endpoints. Suppose that on $I_{xy}$ (R) holds, both inequalities in (U) hold with a common $\nu$ and slack at least $\varepsilon_0>0$, and $h,m,c$ are bounded above and away from zero, uniformly over pairs. Then at most one steady state has $w_x+w_y\in I_{xy}$ for all pairs. There may be others with thresholds outside the intervals.
+\end{proposition}
+
+\section{Multiplicity with quadratic meetings}\label{sec:4}
+
+\begin{proposition}\label{pro:2}
+Let $\gamma=\frac12$, $c=1$. For every $H>3+2\sqrt2$, $r\ge0$ and $\delta>0$ there are finitely many symmetric types and shocks with log-concave survival functions, hazard rates in $[1,H]$ and acceptance probabilities in $[0,1]$, such that the economy has at least three steady states.
+\end{proposition}
+
+\begin{proof}[Sketch of proof]
+Take $n+1$ symmetric types on each side. Like pairs have output $\omega$ more than unlike pairs, and the hazard rate is $1$ below a point $z_0$ and $H$ above it. In a symmetric steady state all types have the same value $w$, and eliminating the stock of singles leaves
+\[\frac{\rho\ell}{2(r+\delta)}=G_0(w)=\frac w{S_\Sigma}+2\varrho\,\frac{w^2A_\Sigma}{S_\Sigma^2},\qquad A_\Sigma=A(2w-\omega)+nA(2w),\]
+with $S_\Sigma$ defined in the same way. Let $\mathbb E$ average over pairs with weights proportional to matches. Up to terms that vanish as $w$ grows, $G_0$ is decreasing when $\mathbb E[h]\,\mathbb E[m]>2$. With thresholds of like pairs below $z_0$ and those of unlike pairs above it, and equal weights, the product is $(1+H)^2/(4H)$, which exceeds $2$ exactly when $H>3+2\sqrt2$. A decreasing stretch gives three solutions for some $\ell$.
+\end{proof}
+
+With identical agents there is a single value of $h$ and $m$, and the comparison is between $hm$ and $2$; log-concavity of the survival function gives $hm\le1$.\footnote{Uniqueness with identical agents on each side does not need symmetry or $\gamma=\frac12$. Let $N$ be the mass of matches, so that $u_x=\ell_X-N$ and $u_y=\ell_Y-N$ are the masses of singles. Adding \eqref{eq:V} over the two sides gives $(r+\delta)T=\rho S(T)\bar u$ with $\bar u=\gamma u_y+(1-\gamma)u_x$. Hence $T$ falls with $N$ and $d\ln A/dN<hm/\bar u\le1/\min\{u_x,u_y\}$. In $\delta N/(u_xu_y)=\rho A(T)$ the left side grows at the rate $1/N+1/u_x+1/u_y$, which is larger, so there is one solution.} With heterogeneous agents averages of $h$ and $m$ enter separately, and by Kantorovich's inequality their product can be as large as $(1+H)^2/(4H)$. This is why log-concavity of the survival function is no longer enough.
+
+With quadratic meetings, $\gamma=\frac12$ and no discounting, let $\bar H$ be the supremum of the ratios $\bar h/\underline h$ for which uniqueness is guaranteed for all shocks satisfying (R) with nondecreasing hazard rates. Corollary~\ref{cor:1} and Proposition~\ref{pro:2} give $5\le\bar H\le3+2\sqrt2<5.83$.
+
+\paragraph{Two numerical economies.} With $H=7$, $21$ symmetric types, $\omega=3$, $z_0=200$ and $r/\delta=0.2$, and with acceptance probabilities normalized as in Appendix~\ref{app:B}, there are at least three symmetric steady states for $\rho\ell/2.4$ between $105{,}313$ and $107{,}212$; see panel (a) of Figure~\ref{fig:mult}. At $\rho\ell/2.4=106{,}300$ between $.23$ and $.32$ percent of agents are single, and an unmatched agent has $12{,}000$ to $17{,}000$ meetings per match duration. The example locates the bound and is not meant as a calibration. Heavy-tailed shocks can also generate multiplicity. With Pareto survival functions $\min(1,c_{ij}T^{-22})$, $\gamma=.95$, $r=0$ and two types on each side, there are at least three steady states, in which $7.6\%$, $19.6\%$ and $80.2\%$ of the second type on side $Y$ are single. Appendix~\ref{app:B} gives the parameters and describes the computer-assisted proofs.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/fig1_multiplicity.pdf}
+\caption{Non-monotone meeting requirements. (a) The function $G_0$ for the economy with $H=7$; the equation $G_0(w)=\rho\ell/2.4$ has at least three solutions in the shaded band. (b) The function $G$ for the economy of Proposition~\ref{pro:3} with the constants $C_{ij}$ listed in Appendix~\ref{app:B}; in reading (a) the vertical axis is multiplied by $e^{462}$. Points I--III, where $G(\rho)=\sigma$, are the steady states in Table~\ref{tab:three}.}\label{fig:mult}
+\end{figure}
+
+\section{Constant returns to scale}\label{sec:5}
+
+Let total meetings be $\sigma\mu(U,V)$, where $\mu$ is $C^1$, increasing and homogeneous of degree one, with elasticities $\varepsilon_U+\varepsilon_V=1$. Agent $x$ meets $y$ at rate $\sigma\mu(U,V)/(UV)\,u_y$.
+
+\paragraph{Reduction.} Following \citet{LNT2020}, a steady state is a steady state with quadratic meetings at rate $\rho=\sigma\mu(U,V)/(UV)$. Under (R) and (U), Theorem~\ref{thm:1} gives a unique one for each $\rho$. Let
+\[G(\rho)=\frac{\rho\,U_\rho V_\rho}{\mu(U_\rho,V_\rho)} .\]
+Steady states correspond one to one to solutions of $G(\rho)=\sigma$. If $c=1$ and $h$ is bounded above and away from zero, then $G(0)=0$ and $G(\rho)\to\infty$, so a steady state exists for every $\sigma$ (Appendix~\ref{app:A6}). It is unique for every $\sigma$ if and only if $G$ is strictly increasing.
+
+\begin{proposition}[quadratic uniqueness does not carry over]\label{pro:3}
+There is an economy with exponential shocks, acceptance probabilities in $[0,1]$, hazard rates differing by a factor $4.9$, $\gamma=\frac12$ and $r=0$, whose steady state is unique for every quadratic meeting rate and which has at least three steady states when meetings are $\sigma\sqrt{UV}$ for some $\sigma$.
+\end{proposition}
+
+The economy (parameters in Appendix~\ref{app:B}) has two identical sides with four types of masses $1400$, $761$, $1343$ and $306$. The acceptance probabilities are $C_{ij}e^{-T/\theta_{ij}}$; four pairs of types trade in significant amounts, $1$--$1$, $1$--$3$, $2$--$3$ and $2$--$4$, with $\theta_{13}=1$ and $\theta_{11}=\theta_{23}=\theta_{24}=1/4.9$. Panel (b) of Figure~\ref{fig:mult} shows $G$, which falls over an interval of $\rho$. The three steady states are described in Table~\ref{tab:three}.
+
+\begin{table}[t]\centering
+\caption{Three steady states of the economy in Proposition~\ref{pro:3}}\label{tab:three}
+\begin{tabular}{lccc}\toprule
+ & I & II & III\\\midrule
+share single, all types & 6.46\% & 4.28\% & 2.68\%\\
+share single, type 4 & 71.9\% & 44.3\% & 23.9\%\\
+share of type 4 in the pool & 89\% & 83\% & 72\%\\\bottomrule
+\end{tabular}\end{table}
+
+With two identical sides $U=V$, so everybody meets partners at the same rate $\sigma$ in all three. The difference is whom they meet. In steady state I type 4 fills the pool, the other types rarely meet one another, and type 2 has a high enough outside option to turn type 4 down. In steady state III there are fewer of type 4 in the pool and type 3 has become more demanding. The outside option of type 2 has fallen, so it accepts type 4 more often, which keeps the pool thin.
+
+\paragraph{Scale of meetings.} Only the products $\sigma C_{ij}$ matter for \eqref{eq:V} and \eqref{eq:F}, so there is a choice of how to read the example, and the two readings support different statements.
+
+
+\begin{enumerate}[label=(\alph*)]
+\item Choose $C_{ij}\le1$, so that $C_{ij}e^{-T/\theta_{ij}}$ is a probability for all $T\ge0$. All of Proposition~\ref{pro:3} holds. The implied $\sigma$ is of order $e^{467}$ per match duration: the example is a statement about the model, not about a market.
+\item Scale $C_{ij}$ up and cap the probabilities at one. The same three allocations are steady states, all realized probabilities are below one, and $\sigma\approx2{,}377$ meetings per match duration. The cap makes acceptance insensitive at low thresholds, so (U) fails there, and we do not claim that this version has a unique steady state under quadratic meetings. By Proposition~\ref{pro:1} it has at most one in which no pair is at the cap.
+\end{enumerate}
+
+\begin{theorem}\label{thm:2}
+Let (R) hold and consider a steady state with meeting function $\sigma\mu$. Let $W_X$ and $W_Y$ be the average $w$ of unmatched agents on each side and
+\[\widetilde W=(1-\varepsilon_U)\frac{W_X}{\gamma}+(1-\varepsilon_V)\frac{W_Y}{1-\gamma},\qquad \beta=\frac{1/U+1/V}{(1-\varepsilon_U)/U+(1-\varepsilon_V)/V}\ge1 .\]
+Suppose there are $\nu>0$ and $\tau$ with $(\beta-1)\nu+\tau\ge0$ such that at almost all pairs of this steady state the symmetric matrix
+\[\mathcal N=\begin{pmatrix}\nu-\frac m4&-\frac12(\varrho-\frac c2+\nu h)&-\frac\tau2\\[6pt] \cdot&\varrho h-\frac{c^2g^2}{4m}&\frac12\big(\tau h-\frac{c(1-g^2)}2\big)\\[6pt] \cdot&\cdot&\frac{(1-g^2)m}4+\frac{m((\beta-1)\nu+\tau)}{\varrho \widetilde W}\end{pmatrix}\]
+is positive definite. Then through this steady state passes a unique local branch of steady states with quadratic meetings, and $dG/d\rho>0$ at it. If (U) holds for all $T\ge0$, this branch is the global one of the reduction.
+\end{theorem}
+
+The upper left block of $\mathcal N$ is condition (U) at the pair. The last row adds the aggregate response of the pool, and its last entry is large when $\widetilde W$ is small. Two cases are simple. If the two sides have equal mass, then $U=V$, $\beta=2$ and $\widetilde W=W:=W_X+W_Y$ whatever the elasticities of $\mu$. If $\mu=\sqrt{UV}$ and $\gamma=\frac12$, then $\beta=2$ and $\widetilde W=W$ for any masses.
+
+\paragraph{What $W$ measures.} With $U=V$ and $\gamma=\frac12$,
+\[W=\frac{\phi}{r+\delta}\,\mathbb E[m],\]
+where $\phi$ is the rate at which unmatched agents find partners. Relative to the scale of shocks, $W$ is roughly the ratio of the matching rate to the separation rate.
+
+\begin{corollary}[logistic shocks, constant returns]\label{cor:3}
+Let shocks be logistic with common scale $s$, $\gamma=\frac12$ and $A_{xy}(0)\le\bar\alpha_0$ for all pairs.
+
+(a) Let the two sides have equal masses and $\mu(1,1)=1$. If
+\[\frac\sigma{r+\delta}<\Sigma^*(\bar\alpha_0,\varrho)\]
+for one of the values of $\bar\alpha_0$ and $\varrho=1+r/\delta$ in Table~\ref{tab:crs}, the steady state is unique, for every distribution of types and every constant-returns $\mu$.
+
+(b) Let $\mu=\sqrt{UV}$, with any masses. If for some $\nu>0$ and $\tau$ with $\nu+\tau\ge0$ the matrix $\mathcal N$ with $\widetilde W=\bar W$ is positive definite for all $\alpha\in(0,\bar\alpha_0]$, where $\bar W$ is the bound on $W$ defined in Appendix~\ref{app:A8}, the steady state is unique.
+\end{corollary}
+
+\begin{table}[t]\centering
+\caption{Logistic shocks with constant returns (rounded down)}\label{tab:crs}
+\begin{tabular}{llccccc}\toprule
+$r/\delta$ & $\bar\alpha_0$ & .5 & .6 & .7 & .8 & .85\\\midrule
+0 & $W^*/s$ & 60.91 & 35.86 & 20.55 & 10.29 & 6.27\\
+ & $\Sigma^*$ & $1.0\cdot10^{15}$ & $1.4\cdot10^{9}$ & 255,390 & 441 & 25.4\\\addlinespace
+0.2 & $W^*/s$ & 48.49 & 27.99 & 15.44 & 7.01 & 3.69\\
+ & $\Sigma^*$ & $1.6\cdot10^{12}$ & $2.2\cdot10^{7}$ & 14,900 & 58.3 & 4.1\\\bottomrule
+\end{tabular}\end{table}
+
+In Table~\ref{tab:crs}, $W^*$ is a number such that $\mathcal N$ is positive definite for all $\alpha\in(0,\bar\alpha_0]$ whenever $W\le W^*$, verified in interval arithmetic, and $\Sigma^*=(W^*/s)\,e^{W^*/(2s)}(1-\bar\alpha_0)/\bar\alpha_0$.
+
+\section{An illustration}\label{sec:6}
+
+This section shows how the conditions are used. The example is the U.S. marriage market in 2022 with two types, college graduates and others. It is a calibration of a stylized model, and the frequency of meetings is not identified by the data; the conclusion is conditional on it.
+
+\paragraph{Inputs.} From Census Bureau tables \citep{Census} we take the numbers of married couples by degree of husband and wife (CPS 2022, Table FG3; in thousands, 28,799 with neither, 8,273 wife only, 6,446 husband only, 19,673 both), of never-married, divorced and widowed men and women aged 25 and over by degree (CPS 2022 educational attainment, Tables 2-3 and 2-2; men 30,562 and 12,512, women 33,164 and 16,089; without the widowed, men 27,740 and 11,630, women 24,165 and 13,610; the first number in each pair is the total less those with a bachelor's degree or more, which differs by at most 2 thousand from the sum of the separately rounded categories), and of women who married in the previous year (ACS 2022, Table B12501; 2,322,727). Matches end exogenously, shocks are logistic, bargaining is symmetric and meetings are $\sigma\sqrt{UV}$. Steady state gives $\delta=.037$ a year.
+
+\paragraph{Inversion.} Relative acceptance probabilities follow from couples and singles, $\alpha_{xy}\propto M_{xy}/(u_xu_y)$. Their level is free. We index it by $a_{\max}$, the largest realized acceptance probability; a lower $a_{\max}$ means that singles meet more often. Given $a_{\max}$, \eqref{eq:V} yields $w$ and the logistic form yields net output $f_{xy}$. All quantities that enter the uniqueness conditions depend on $r$ and $\delta$ only through $r/\delta$.
+
+The masses of men and women differ, so for constant returns we use part (b) of Corollary~\ref{cor:3}.
+
+\begin{lemma}\label{lem:1}
+In this calibration $\max f$, $\sigma e^{\max f/s}$ and $\bar W$ are increasing in $a_{\max}$. If the conditions of Corollary~\ref{cor:2}, or of Corollary~\ref{cor:3}(b), hold at some $a_{\max}$, they hold at all smaller values.
+\end{lemma}
+
+\paragraph{Result.} Lemma~\ref{lem:1} and an interval computation over $r/\delta$ show that the calibrated economy has exactly one steady state, with quadratic meetings and with $\sigma\sqrt{UV}$,
+
+\begin{itemize}
+\item for every $a_{\max}\le.30$ and every $r/\delta\in[0,2]$;
+\item for every $a_{\max}\le.40$ and every $r/\delta\in[1.3,2]$, that is, for annual discount rates from $4.8$ to $7.3$ percent.
+\end{itemize}
+
+Both statements hold with and without the widowed among singles. Including the widowed, $a_{\max}=.4$ corresponds to a single man meeting $.44$ single women a year and $a_{\max}=.3$ to $.59$. For $r=.05$ and $a_{\max}=.5$, Corollary~\ref{cor:2} still applies and Corollary~\ref{cor:3}(b) does not; at $.6$ neither does. We also solved the economies with $\sigma\sqrt{UV}$ for eight values of $a_{\max}$ between $.02$ and $.6$, for $r=.02$ and $r=.05$ and for both pools of singles, each from 25 random starting points, of which between 19 and 24 converged. In each economy all converged runs gave the same steady state. Figure~\ref{fig:region} shows the region in which the conditions hold.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.68\textwidth]{figures/fig2_region.pdf}
+\caption{Where the conditions hold in the calibration, singles including the widowed. Dark: quadratic meetings and $\sigma\sqrt{UV}$. Light: quadratic meetings only. Shading is computed on a grid in floating point; the outlined rectangles are the regions verified in interval arithmetic. The dotted line is $r=.05$.}\label{fig:region}
+\end{figure}
+
+The conditions involve the total numbers of men and women, $\max f$, $\sigma$, $s$, $\delta$ and $r$, but not the shares of graduates. A comparison of steady states of this calibrated economy at different levels of education, holding these quantities fixed, therefore does not involve a choice between steady states as long as the conditions hold.
+
+The three tables refer to slightly different populations, age is ignored, not all singles are searching, and separation here includes death. The exercise says when multiplicity can be excluded in the calibrated model, not whether the actual market has a unique steady state.
+
+\section{Discussion}\label{sec:7}
+
+\paragraph{How strong are the conditions?} They require shocks that are large relative to match output. As shocks become small relative to output the conditions fail, so the results do not settle uniqueness in the model without shocks. They also fail for pairs that would match almost surely, and with frequent meetings the constant-returns bound becomes demanding: with $U=V$, $\gamma=\frac12$, logistic shocks, a monthly job-finding rate of $.45$, a separation rate of $.034$ and a discount rate of $.004$, $W/s$ is at least $11.8$, more than the values of $W^*/s$ in Table~\ref{tab:crs} for $\bar\alpha_0=.8$. Theorem~\ref{thm:2} still applies to a steady state in which no realized acceptance probability exceeds $.66$, and shows that no other steady state is arbitrarily close to it.
+
+\paragraph{Logistic shocks.} Outside the region covered by Corollaries~\ref{cor:2} and~\ref{cor:3} we do not know whether logistic shocks permit several steady states. The examples of multiplicity use exponential shocks with different scales, Pareto shocks, and shocks with a sharp change in the hazard rate.
+
+\paragraph{Scope.} The results concern steady states. A unique steady state does not rule out several perfect-foresight paths \citep{ShimerSmith2001}. On-the-job search and free entry are not included. The argument uses Nash bargaining with constant shares; when workers have no bargaining power and firms compete as in sequential-auction models the feedback studied here is absent.
+
+\paragraph{Open questions.} Two questions remain open: whether uniqueness holds for hazard ratios between $5$ and $3+2\sqrt2$, and whether the logistic model always has a unique steady state.
+
+\section*{Data and code}
+The source of the paper, all programs, the interval certificates and their stored output are at \url{https://github.com/Guuuu233/search-matching-steady-state-uniqueness}. The Census Bureau tables are public and are not redistributed; the package gives their names and locations and a program that recomputes the inputs from them.
+
+\section*{Statement on AI involvement}
+This paper was produced with substantial AI assistance, at the request of and under the direction of the human researcher. Claude (Anthropic) proposed the question, derived the results, wrote the proofs, the programs and the text, and carried out the literature search. ChatGPT (GPT-6.2, OpenAI) reviewed the work at four points, the last time with the complete paper and the replication package, and contributed to it: it asked for the uniform inverse bound and the continuation argument on general type spaces, suggested replacing a numerical threshold for logistic shocks by an analytical one, pointed out the two readings of the example in Proposition~\ref{pro:3}, asked for the monotonicity argument and interval verification in Section~\ref{sec:6}, proposed the explicit choice of $c_*$ and $h_*$ in the proof of Proposition~\ref{pro:1}, and drafted a version of the abstract. The paper has not been peer reviewed. The author is responsible for the content.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt plus 1pt}
+\bibitem[Atakan et~al.(2026)Atakan, Richter, and Tsur]{ART2026}
+Atakan, A., M.~Richter, and M.~Tsur (2026). Efficient investment, search, and sorting in matching markets. \emph{Theoretical Economics} 21(3), 810--848.
+\bibitem[Bonneton and Sandmann(2026)]{BonnetonSandmann2026}
+Bonneton, N., and C.~Sandmann (2026). Search and matching without reciprocity. arXiv:2610.24230.
+\bibitem[Borovi\v{c}kov\'a and Shimer(2024)]{BS2024}
+Borovi\v{c}kov\'a, K., and R.~Shimer (2024). Assortative matching and wages: The role of selection. NBER Working Paper 33184.
+\bibitem[Borovi\v{c}kov\'a and Shimer(2026)]{BS2026}
+Borovi\v{c}kov\'a, K., and R.~Shimer (2026). Assortative matching and wages: The role of selection. Manuscript, revised December 11, 2026.
+\bibitem[Burdett and Coles(1997)]{BurdettColes1997}
+Burdett, K., and M.~G. Coles (1997). Marriage and class. \emph{Quarterly Journal of Economics} 112(1), 141--168.
+\bibitem[Burdett and Coles(1999)]{BurdettColes1999}
+Burdett, K., and M.~G. Coles (1999). Long-term partnership formation: Marriage and employment. \emph{Economic Journal} 109(456), 307--334.
+\bibitem[Burdett and Wright(1998)]{BurdettWright1998}
+Burdett, K., and R.~Wright (1998). Two-sided search with nontransferable utility. \emph{Review of Economic Dynamics} 1(1), 220--245.
+\bibitem[Chade and Kircher(2023)]{ChadeKircher2023}
+Chade, H., and P.~Kircher (2023). Matching with search frictions. In F.~Echenique, N.~Immorlica, and V.~V. Vazirani (eds.), \emph{Online and Matching-Based Market Design}, 402--427. Cambridge University Press.
+\bibitem[Chen et~al.(2026)Chen, Choo, Galichon, and Weber]{CCGW2026}
+Chen, L., E.~Choo, A.~Galichon, and S.~Weber (2026). Matching function equilibria with partial assignment: Existence, uniqueness and estimation. \emph{Journal of Labor Economics}, published online. doi:10.1086/744671.
+\bibitem[Choo and Siow(2006)]{ChooSiow2006}
+Choo, E., and A.~Siow (2006). Who marries whom and why. \emph{Journal of Political Economy} 114(1), 175--201.
+\bibitem[Coles and Francesconi(2019)]{ColesFrancesconi2019}
+Coles, M.~G., and M.~Francesconi (2019). Equilibrium search with multiple attributes and the impact of equal opportunities for women. \emph{Journal of Political Economy} 127(1), 138--162.
+\bibitem[Gouss\'e et~al.(2017)Gouss\'e, Jacquemet, and Robin]{GJR2017}
+Gouss\'e, M., N.~Jacquemet, and J.-M. Robin (2017). Marriage, labor supply, and home production. \emph{Econometrica} 85(6), 1873--1919.
+\bibitem[Hugonnier et~al.(2022)Hugonnier, Lester, and Weill]{HLW2022}
+Hugonnier, J., B.~Lester, and P.-O. Weill (2022). Heterogeneity in decentralized asset markets. \emph{Theoretical Economics} 17(3), 1313--1356.
+\bibitem[Lauermann and N\"oldeke(2014)]{LN2014}
+Lauermann, S., and G.~N\"oldeke (2014). Stable marriages and search frictions. \emph{Journal of Economic Theory} 151, 163--195.
+\bibitem[Lauermann and N\"oldeke(2025)]{LN2025}
+Lauermann, S., and G.~N\"oldeke (2025). Matching with frictions. In \emph{Handbook of the Economics of Matching}, vol.~2, 579--642. Elsevier. Quoted from the authors' manuscript of July 10, 2025, pp.~66--67.
+\bibitem[Lauermann et~al.(2020)Lauermann, N\"oldeke, and Tr\"oger]{LNT2020}
+Lauermann, S., G.~N\"oldeke, and T.~Tr\"oger (2020). The balance condition in search-and-matching models. \emph{Econometrica} 88(2), 595--618.
+\bibitem[Lentz(2010)]{Lentz2010}
+Lentz, R. (2010). Sorting by search intensity. \emph{Journal of Economic Theory} 145(4), 1436--1452.
+\bibitem[Manea(2017)]{Manea2017}
+Manea, M. (2017). Steady states in matching and bargaining. \emph{Journal of Economic Theory} 167, 206--228.
+\bibitem[P\k{e}ski(2022)]{Peski2022}
+P\k{e}ski, M. (2022). Tractable model of dynamic many-to-many matching. \emph{American Economic Journal: Microeconomics} 14(2), 1--43.
+\bibitem[Sattinger(1995)]{Sattinger1995}
+Sattinger, M. (1995). Search and the efficient assignment of workers to jobs. \emph{International Economic Review} 36(2), 283--302.
+\bibitem[Shimer and Smith(2000)]{ShimerSmith2000}
+Shimer, R., and L.~Smith (2000). Assortative matching and search. \emph{Econometrica} 68(2), 343--369.
+\bibitem[Shimer and Smith(2001)]{ShimerSmith2001}
+Shimer, R., and L.~Smith (2001). Nonstationary search. Unpublished manuscript.
+\bibitem[U.S. Census Bureau(2022)]{Census}
+U.S. Census Bureau (2022). \emph{America's Families and Living Arrangements: 2022}, Table FG3; \emph{Educational Attainment in the United States: 2022}, Tables 2-2 and 2-3; \emph{American Community Survey 2022}, 1-year estimates, Table B12501.
+\end{thebibliography}
+
+\appendix
+\setcounter{lemma}{0}\renewcommand{\thelemma}{A.\arabic{lemma}}
+\section{Proofs}\label{app:A}
+
+\subsection{Setting}\label{app:A1}
+
+For $T<0$ extend $A$ linearly, $A(T)=A(0)+A'(0)T$, and let $c_{xy}A_{xy}$ equal its value at $0$. The extension is positive, and on $[-2,\bar T]$ the functions are uniformly bounded and their modulus of continuity is uniform. Write $\eta=\ln\hat u$, $\mathbf z=(\eta,w)$ and $Z=L^\infty(\ell_X)^2\times L^\infty(\ell_Y)^2$. Define $\Phi(\mathbf z,\rho)$ by
+\[\Phi^1_x=\hat u_x\Big[\frac{r+\delta}{\gamma_x}w_x-\rho\int S_{xy}u_y(dy)\Big],\qquad \Phi^2_x=-\delta(1-\hat u_x)+\rho\,\hat u_x\int A_{xy}u_y(dy),\]
+and likewise for $y$. Zeros with $\hat u>0$ are the solutions of \eqref{eq:V}--\eqref{eq:F}. By (R), $\Phi$ is $C^1$ and $D\Phi$ is uniformly continuous on bounded sets on which $\hat u$ is bounded away from zero.
+
+\begin{lemma}[bounds]\label{lem:A1}
+For $\rho\in[0,\bar\rho]$ every steady state satisfies $\hat u\ge\underline u:=(1+\bar\rho\bar A\bar\ell/\delta)^{-1}$ and $0\le w\le\bar\rho\bar S\bar\ell/(r+\delta)$, where $\bar A,\bar S$ bound $A(0),S(0)$ and $\bar\ell=\max(\ell_X(X),\ell_Y(Y))$.
+\end{lemma}
+
+This is immediate from \eqref{eq:V} and \eqref{eq:F}, since $A$ and $S$ are nonincreasing.
+
+\subsection{The linearization}\label{app:A2}
+
+\begin{lemma}\label{lem:A2}
+There is $C$, depending only on $\bar\rho$ and primitives, such that at every steady state with $\rho\in[0,\bar\rho]$, $D\Phi=D_{\mathbf z}\Phi$ is a bijection of $Z$ with $\|D\Phi^{-1}\|\le C$.
+\end{lemma}
+
+\begin{proof}
+Let $v=d\eta$, $p=dw$, $M(dx,dy)=\rho A_{xy}u_xu_y$, $\kappa_x=(r+\delta)\hat u_x/\gamma_x$, $P=p_x+p_y$, $Q=v_x+v_y$ and $q=v_x-v_y$. We write $\int M$ for the integral over the other side, as a density with respect to $\ell$. At a zero of $\Phi$ the derivative of the factor $\hat u_x$ contributes nothing to $\Phi^1$, and $D\Phi(v,p)=(e^1,e^2)$ reads
+\begin{equation}\kappa_xp_x-\int M(mv_y-cP)=e^1_x,\tag{E1}\label{eq:E1}\end{equation}
+\begin{equation}\delta\hat u_xv_x+\int M(Q-hP)=e^2_x,\tag{E2}\label{eq:E2}\end{equation}
+with the symmetric equations for $y$.
+
+\paragraph{Identity.} Note $\gamma_x\kappa_x=(r+\delta)\hat u_x=\varrho\delta\hat u_x$. Multiply \eqref{eq:E1} by $\gamma_xv_x$ and \eqref{eq:E2} by $\nu v_x-\varrho p_x$, integrate and add over both sides. The terms $\varrho\delta\hat u\,pv$ cancel. Using $v_xv_y=(Q^2-q^2)/4$ and $\gamma v_x+(1-\gamma)v_y=(Q+gq)/2$,
+\begin{equation}\nu\delta\sum\int\hat uv^2-\iint M\mathcal Q=\sum\int\big\{\gamma_xe^1_xv_x+e^2_x(\nu v_x-\varrho p_x)\big\},\tag{E3}\label{eq:E3}\end{equation}
+\[\mathcal Q=\Big(\frac m4-\nu\Big)Q^2+\Big(\varrho-\frac c2+\nu h\Big)PQ-\varrho hP^2-\frac m4q^2-\frac{cg}2Pq .\]
+Maximizing over $q$ adds $c^2g^2P^2/(4m)$. For $\nu>m/4$ the remaining form in $(Q,P)$ is negative semidefinite if and only if $(\varrho-\frac c2+\nu h)^2\le4(\nu-\frac m4)(\varrho h-\frac{c^2g^2}{4m})$; the inequality forces the last factor to be nonnegative. Since $4(\nu-\frac m4)h=4z-k$ and $mh=k$, the right side equals $(4z-k)(\varrho-\frac{c^2g^2}{4k})$. The first part of (U), $4z>k$, gives $h>0$ and $\nu>m/4$, and the second part is the inequality. So (U) gives $\mathcal Q\le0$.
+
+\paragraph{Estimate in $L^2$.} From \eqref{eq:E3}, $\nu\delta\underline u\|v\|_2^2\le C_1\|e\|_2(\|v\|_2+\|p\|_2)$. Multiplying \eqref{eq:E1} by $p_x$ and adding,
+\[\sum\int\kappa p^2+\iint McP^2=\iint Mm(v_yp_x+v_xp_y)+\sum\int e^1p .\]
+Since $mA=S\le\bar S$ and $\kappa\ge(r+\delta)\underline u$, $\|p\|_2\le C_2(\|v\|_2+\|e\|_2)$. The two inequalities give $\|v\|_2+\|p\|_2\le C_3\|e\|_2$.
+
+\paragraph{From $L^2$ to $L^\infty$.} Solve \eqref{eq:E1} for $p_x(\kappa_x+\int Mc)=e^1_x+\int M(mv_y-cp_y)$, and \eqref{eq:E2} for $v_x(\delta\hat u_x+\int M)=e^2_x-\int M(v_y-hP)$. The kernels are bounded and the measures finite, so by the Cauchy--Schwarz inequality the integrals are bounded pointwise by $C\|(v,p)\|_2$ and, in the second equation, $C|p_x|$. Hence $\|(v,p)\|_\infty\le C_4\|e\|_\infty$.
+
+\paragraph{Surjectivity.} On $L^2$ write $D\Phi=B+K$. $B$ is multiplication by lower triangular $2\times2$ matrices with diagonal entries $\kappa_x+\int Mc$ and $\delta\hat u_x+\int M$, bounded below, and bounded off-diagonal entries, so $B$ is invertible. $K$ is an integral operator with bounded kernel on a finite measure space, hence Hilbert--Schmidt. So $D\Phi$ is Fredholm of index zero on $L^2$; it is injective by the estimate, hence bijective. For $e\in L^\infty$ the solution lies in $L^\infty$ by the previous step.
+\end{proof}
+
+\subsection{Proof of Theorem 1}\label{app:A3}
+
+\begin{lemma}\label{lem:A3}
+There are $R_0\in(0,1]$ and $t_0>0$ such that for every steady state $(\mathbf z^0,\rho^0)$ with $\rho^0\in[0,\bar\rho]$ and every $\rho\in[0,\bar\rho]$ with $|\rho-\rho^0|\le t_0$, $\Phi(\cdot,\rho)$ has exactly one zero in the ball $B(\mathbf z^0,R_0)$. It is a steady state and is $C^1$ in $\rho$.
+\end{lemma}
+
+\begin{proof}
+Let $L=D\Phi(\mathbf z^0,\rho^0)$, so $\|L^{-1}\|\le C$. On the 1-neighborhood of the set of $\mathbf z$ allowed by Lemma~\ref{lem:A1}, $D\Phi$ is uniformly continuous and $\|\partial_\rho\Phi\|\le C_5$. Choose $R_0,t_0$ with $\|D\Phi(\mathbf z,\rho)-L\|\le1/(2C)$ on the ball and $CC_5t_0\le R_0/2$. Then $\mathbf z\mapsto \mathbf z-L^{-1}\Phi(\mathbf z,\rho)$ is a contraction of the ball with modulus $\frac12$. Differentiability is the implicit function theorem. At the zero $\hat u>0$, so \eqref{eq:F} gives $\hat u\le1$, and since the extended $S$ is positive \eqref{eq:V} gives $w\ge0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:1}]
+At $\rho=0$ the only steady state is $\hat u=1$, $w=0$. Fix $\bar\rho$. Existence at $\bar\rho$ follows by applying Lemma~\ref{lem:A3} finitely many times from $\rho=0$ with step $t_0$. For uniqueness let $\mathbf z^1,\mathbf z^2$ be steady states at $\rho^*\le\bar\rho$. Continue each down to $\rho=0$ with step $t_0$. This gives two continuous paths of steady states on $[0,\rho^*]$, which agree at $0$. The set where they agree is closed, and open by local uniqueness. So they agree on $[0,\rho^*]$. This is uniqueness up to null sets. Given the solution on side $Y$ almost everywhere, the left side of \eqref{eq:V} increases and the right side does not increase in $w_x$, so $w_x$, and then $\hat u_x$ by \eqref{eq:F}, is determined for every $x$.
+\end{proof}
+
+\subsection{Proofs of Corollaries 1 and 2}\label{app:A4}
+
+\begin{proof}[Proof of Corollary~\ref{cor:1}]
+Nondecreasing $h$ gives $k\le1$, and (U) is implied by $z^2-(2\varrho+1)z+\varrho^2+\frac14\le0$ together with $4z>1$. The roots have ratio $H^*(\varrho)$. Choose $\nu$ so that $\nu\underline h$ is the smaller root, which is at least $\frac12$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:2}]
+Let $s=1$ and $\alpha=A(T)\in(0,A(0)]$. Then $h=1-\alpha$, $m=1/\lambda(\alpha)$ and $k=\kappa(\alpha)$ with
+\[\kappa(\alpha)=-\frac{(1-\alpha)\ln(1-\alpha)}\alpha=1-\sum_{n\ge1}\frac{\alpha^n}{n(n+1)},\qquad \lambda(\alpha)=\frac{\alpha}{-\ln(1-\alpha)}=1-\sum_{n\ge1}G_n\alpha^n,\]
+where $G_n>0$ are the absolute values of the Gregory coefficients. With $\nu=\nu_0$, the second part of (U) is $\varphi(\alpha)\ge0$.
+
+
+
+\noindent(i) $\varphi''(\alpha)=-2\nu_0^2+\varrho\sum_{n\ge2}\frac{n-1}{n+1}\alpha^{n-2}+\nu_0g^2\sum_{n\ge2}n(n-1)G_n\alpha^{n-2}$ is increasing, so $\varphi$ is concave on an initial interval and convex afterwards (one of the two may be empty).
+
+
+\noindent(ii) $\varphi(0)=0$, because $\nu_0$ is the larger root of $(\varrho-\frac12+\nu)^2=(4\nu-1)(\varrho-\frac{g^2}4)$. A quarter of its discriminant is $(1-g^2)(\varrho-\frac{g^2}4)>0$.
+
+
+\noindent(iii) $\varphi'(0)=2\nu_0^2-(2\varrho+1-\frac{g^2}2)\nu_0+\frac\varrho2$. Substituting for $\nu_0^2$ and using $\nu_0\ge\varrho+\frac{1-g^2}2$ gives $\varphi'(0)\ge(1-g^2)(\frac52\varrho-\frac34g^2)>0$.
+
+
+\noindent(iv) $\varphi(1)=\frac{g^2}4-(\varrho-\frac12)^2<0$.
+
+On the concave part $\varphi$ rises from zero, so $\{\varphi>0\}$ is an interval starting at $0$. On the convex part, whose right end value is negative, $\{\varphi\ge0\}$ is empty or an interval beginning at its left end. Hence $\{\varphi>0\}=(0,\bar\alpha)$. Where $\varphi\ge0$ the product $(4z-k)(\varrho-\frac{g^2}{4k})$ is at least $(\varrho-\frac12+z)^2>0$, so neither factor changes sign on $(0,\bar\alpha)$; both are positive near $0$. So $4z>k$.
+\end{proof}
+
+\subsection{Proofs of Propositions 1 and 2}\label{app:A5}
+
+\begin{proof}[Proof of Proposition~\ref{pro:1}]
+Write $I_{xy}=[a,b]$, where $a$ and $b$ are measurable functions of the pair. We change $(A,S,c)$ outside $I_{xy}$ so that (R) and (U) hold for all $T\ge0$. Two steady states with thresholds in the intervals are then steady states of the modified model, and coincide by Theorem~\ref{thm:1}. Consider $T>b$; the construction below $a$ is the mirror image, with $m_a$ in place of $m_b$ and $m'$ going to $0$ as $T$ decreases.
+
+\paragraph{Effective intensities.} The modified $A$ may exceed one below $a$. This is harmless. \eqref{eq:V}, \eqref{eq:F}, (R) and (U) never use $A\le1$: $A$ enters only through the matching intensity $\rho A$, and the proof of Theorem~\ref{thm:1} needs only that $A$ is positive, nonincreasing and bounded. It is bounded, because $A_{xy}(a)$ is bounded by (R), $\ln A(T)=\ln A(a)+\int_T^ah$ and the intervals and $h$ are uniformly bounded. If one prefers probabilities, let $B\ge1$ be a bound common to all pairs and replace $(A,S,\rho)$ by $(A/B,S/B,B\rho)$. This changes neither \eqref{eq:V}--\eqref{eq:F} nor $h,m,c$ and (U), hence none of the steady states being compared.
+
+\paragraph{Target.} Hold $m$ at $m_b=m(b)$ and set
+\[c_*=\frac{\varrho m_b}\nu,\qquad h_*=\frac{c_*}{m_b}=\frac\varrho\nu .\]
+Then $k=c_*$ and $\nu h_*=\varrho$. With $a_0=\nu/m_b-\frac12$ and $y=\varrho/c$, condition (U) at $(h,c)=(c/m_b,c)$ reads
+\[y^2-(2a_0+1)y+a_0^2+(4a_0+1)\frac{g^2}4\le0 .\]
+The choice of $c_*$ is $y=\nu/m_b=a_0+\frac12$, the midpoint of the two roots, where the left side equals $-\frac14(4a_0+1)(1-g^2)$. On the intervals $4a_0+1=(4z-k)/k$ is bounded below by a positive constant, since $4z-k\ge\varepsilon_0$ and $k$ is bounded, and $c_*$ is bounded above and away from zero because $m_b$ is. So the second part of (U) holds at $(h_*,c_*)$ with a margin that is uniform over pairs. The first part does as well: $4\nu h_*-c_*=c_*(4a_0+1)$. As $c_*$ depends on the pair only through $m_b$, it is measurable.
+
+\paragraph{Transition.} On $[b,b+\varepsilon]$ let $m'(T)$ go linearly from $h_bm_b-c_b$ to $0$ and $c(T)$ linearly from $c_b$ to $c_*$, and set $h=(c+m')/m$. At $b$ this matches the original functions, since $m'=hm-c$ there. Keep $m,c,h$ constant beyond $b+\varepsilon$. Recover $A$ from $A'=-hA$ and set $S=mA$. Then $S'=(m'-mh)A=-cA$, and $h$ is continuous, so $A$ is $C^1$. All functions are explicit in $(T,a,b)$ and the values at the endpoints, so they are measurable in the pair, and the bounds and moduli of continuity required by (R) are uniform for fixed $\varepsilon$. During the transition $m=m_b+O(\varepsilon)$, and $(h,c)$ is within $O(\varepsilon)$ of the segment from $(h_b,c_b)$ to $(h_*,c_*)$, uniformly over pairs.
+
+\paragraph{Convexity.} For fixed $\nu$ and $m$, $\mathcal Q$ is a quadratic form in $(Q,P,q)$ with coefficients affine in $(h,c)$. Since $\nu,h,m,c$ are bounded and $h,m$ are bounded away from zero, slack in (U) that is uniform over pairs is equivalent to a uniform negative bound on the largest eigenvalue of $\mathcal Q$. The largest eigenvalue is a convex function of $(h,c)$, so on the segment it is at most the larger of its values at the two ends. For small $\varepsilon$, uniform over pairs, it stays negative during the transition, and (U) holds throughout.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{pro:2}]
+Consider the economy of the sketch; two identical sides are equivalent to a single population. In a symmetric steady state $(r+\delta)w=\frac\rho2uS_\Sigma(w)$ and $\delta(\ell-u)=\rho u^2A_\Sigma(w)$, which gives the equation in the text. Except at the kink,
+\[\frac{d\ln A_\Sigma}{dw}=-2\,\mathbb E[h],\qquad\frac{d\ln S_\Sigma}{dw}=-\frac2{\mathbb E[m]},\qquad \frac{d}{dw}\ln\frac{w^2A_\Sigma}{S_\Sigma^2}=\frac2w-2\,\mathbb E[h]+\frac4{\mathbb E[m]} .\]
+Hold $z_0-(2w-\omega)$ and $2w-z_0>0$ fixed, the first large and the second small. Then $(h,m)$ tends to $(1,1)$ for like pairs and equals $(H,1/H)$ for unlike pairs. Choose $n$ so that the two groups have equal flows. $\mathbb E[h]\mathbb E[m]$ is then close to $(1+H)^2/(4H)>2$, so the last two terms sum to less than some $-c_0<0$. This fixes $\omega=[z_0-(2w-\omega)]+(2w-z_0)$. Now let $z_0$, and with it $w$, grow. Then $2/w\to0$; the ratio of $w/S_\Sigma$ to the second term of $G_0$ is $\mathbb E[m]/(2\varrho w)\to0$, and the logarithmic derivative of $w/S_\Sigma$ is bounded. So $G_0$ is strictly decreasing on some interval. As $G_0(0)=0$ and $G_0(\infty)=\infty$, for some $\ell$ the equation has at least three roots, each a symmetric steady state.
+
+\paragraph{Probabilities.} Dividing $A$ by $A(-\omega)$ and multiplying $\rho$ by the same number makes all acceptance probabilities at $T\ge0$ at most one without changing the steady states; hazard rates are then in $[1,H]$ for all $T\ge0$. Smoothing the kink over a short interval changes $A$ and $S$ uniformly little, so $G_0$ still has three crossings, and (R) holds.
+\end{proof}
+
+(A less extreme meeting rate is obtained by capping $A$ at one below the smallest threshold in play. The survival function stays log-concave, but the hazard rate is zero below the cap.)
+
+\subsection{Existence with constant returns}\label{app:A6}
+
+Let $c=1$ and $0<\underline h\le h\le\bar h$ for all $T\ge0$. Then $1/\bar h\le m\le1/\underline h$ and $S(T)\le\bar Se^{-\underline hT}$. \eqref{eq:V} gives $w_xe^{\underline hw_x}\le C\rho$, so $w_x\le C\ln\rho$ for large $\rho$. Since $A=S/m\le\bar hS$, $\rho\int A\,u_y\le\bar h(r+\delta)w_x/\gamma_x$, and \eqref{eq:F} gives $\hat u_x\ge1/(1+C\ln\rho)$. As $\mu(U,V)$ is bounded, $G(\rho)\ge C\rho/(\ln\rho)^2\to\infty$. $G$ is continuous by Theorem~\ref{thm:1} and $G(0)=0$. Logistic shocks with $A_{xy}(0)$ bounded away from one satisfy the hypotheses.
+
+\subsection{Proof of Theorem 2}\label{app:A7}
+
+\begin{proof}[Proof of Theorem~\ref{thm:2}]
+The upper left block of $\mathcal N$ being positive definite at almost all pairs of the steady state gives $\mathcal Q\le0$ there, which is all that Lemma~\ref{lem:A2} uses. So $D\Phi$ is invertible at the steady state and Lemma~\ref{lem:A3} gives the local branch. Let $v,p$ be the responses to $d\ln\rho=1$ and $\chi=(r+\delta)/\rho$, and let $M_0=u_xu_yA$. Differentiating \eqref{eq:V} and \eqref{eq:F},
+\[\frac{\chi u_x}{\gamma_x}p_x=\int M_0\big(m(v_y+1)-cP\big),\qquad \frac{\chi u_x}\varrho v_x+\int M_0(v_x+v_y+1-hP)=0 .\]
+Let $D=\int u_xv_x=\int u_yv_y$; the two are equal because the flows out of both pools are equal. Put $\tilde v=v+\frac12$ and from now on $Q=\tilde v_x+\tilde v_y$, $q=\tilde v_x-\tilde v_y$. With $1/J=(1-\varepsilon_U)/U+(1-\varepsilon_V)/V$ we have $d\ln G/d\ln\rho=1+D/J$. Suppose, to the contrary, that $D=-\xi J$ with $\xi\ge1$.
+
+Multiply the first equation (left minus right side) by $\gamma_xv_x$, the second by $-\varrho p_x+\nu\tilde v_x$, add over both sides, and subtract $\tau$ times the second equation integrated over $X$. The terms in $p_xv_x$ cancel and
+\begin{equation}\begin{aligned}0=\iint M_0\Big\{&\Big(\nu-\frac m4\Big)Q^2-\Big(\varrho-\frac c2+\nu h\Big)PQ+\varrho hP^2+\frac m4q^2\\&+\frac g2q(cP-m)+\frac m4-\frac{cP}2-\tau(Q-hP)\Big\}+\frac{\nu \chi }\varrho\sum\int u\Big(v^2+\frac v2\Big)-\frac{\tau \chi }\varrho D .\end{aligned}\tag{E4}\label{eq:E4}\end{equation}
+Minimizing over $q$ subtracts $\frac{g^2}{4m}(cP-m)^2$, and the braces are at least $(Q,P,1)\mathcal N^0(Q,P,1)^\top$, where $\mathcal N^0$ is $\mathcal N$ without the term containing $\widetilde W$. By the Cauchy--Schwarz inequality $\sum\int uv^2\ge D^2(\frac1U+\frac1V)=\beta D^2/J$, and $\frac12\sum\int uv=D$. The last two terms of \eqref{eq:E4} are therefore at least
+\[\frac \chi \varrho\,\xi J\big[\nu(\beta\xi-1)+\tau\big]\ge\frac \chi \varrho J\big[(\beta-1)\nu+\tau\big].\]
+Integrating \eqref{eq:V} gives $\iint M_0m=\frac \chi \gamma UW_X=\frac \chi {1-\gamma}VW_Y$, so $\chi J=\iint M_0m/\widetilde W$. Substituting in \eqref{eq:E4}, $0\ge\iint M_0\,(Q,P,1)\mathcal N(Q,P,1)^\top>0$, a contradiction.
+\end{proof}
+
+\subsection{Proof of Corollary 3}\label{app:A8}
+
+\begin{proof}[Proof of Corollary~\ref{cor:3}]
+\emph{Part (a).} $\mathcal N$ is positive definite for all $\alpha\in(0,\bar\alpha_0]$ if $W\le W^*$, since only its last entry depends on $W$ and it is decreasing in $W$. The upper left block then gives (U) for all $T\ge0$, so the reduction and Appendix~\ref{app:A6} apply. With equal masses $U=V$, and every agent meets partners at rate $\sigma$ in every steady state. Since $S\le s\,e^{(f_{xy}-T)/s}$, $T\ge w_x$ and $e^{f_{xy}/s}\le\bar\alpha_0/(1-\bar\alpha_0)$, \eqref{eq:V} gives
+\[\frac{w_x}s\,e^{w_x/s}\le K:=\frac\sigma{2(r+\delta)}\frac{\bar\alpha_0}{1-\bar\alpha_0},\]
+so $W\le2s\Lambda(K)$ in every steady state, with $\Lambda$ the Lambert function. The condition in the corollary is $2\Lambda(K)<W^*/s$. By Theorem~\ref{thm:2}, $G$ has positive slope at every solution of $G(\rho)=\sigma$. A $C^1$ function cannot cross a level upward twice in succession, so the solution is unique.
+
+\emph{Part (b).} Then $\beta=2$ and $\widetilde W=W$. Let $\Delta$ be the difference of the masses and $\ell_{\min}$ the smaller one. The difference between unmatched totals is also $\Delta$. The short side meets partners at rate $\sigma\sqrt R$ and the long side at rate at most $\sigma$, where $R\ge1$ is the ratio of unmatched totals. Let $\bar f=\sup f_{xy}$. Acceptance probabilities are at most $e^{\bar f/s}$, so by \eqref{eq:F} $R\le1+\frac\Delta{\ell_{\min}}(1+\frac{\sigma e^{\bar f/s}}\delta\sqrt R)$. The right side is concave in $R$ and exceeds $R$ at $R=1$ if $\Delta>0$, so $R\le\bar R$, its unique fixed point in $[1,\infty)$. With $K=\sigma e^{\bar f/s}/(2(r+\delta))$, $W\le\bar W:=s[\Lambda(K\sqrt{\bar R})+\Lambda(K)]$, which replaces $2s\Lambda(K)$, and the rest of the argument is unchanged.
+\end{proof}
+
+\subsection{Proof of Lemma 1}\label{app:A9}
+
+\begin{proof}[Proof of Lemma~\ref{lem:1}]
+Let $s=1$, $x_{xy}=M_{xy}/(u_xu_y)$ divided by its maximum, so $\alpha_{xy}=a_{\max}x_{xy}$, and $\rho$ is proportional to $1/a_{\max}$. In \eqref{eq:V}, $w_x$ is a sum of terms proportional to $-\ln(1-a_{\max}x_{xy})/a_{\max}$, which are increasing in $a_{\max}$. So $T$ is increasing, and so are $e^{f_{xy}}=e^{T}\alpha_{xy}/(1-\alpha_{xy})$ and $\sigma e^{f_{xy}}\propto e^Tx_{xy}/(1-a_{\max}x_{xy})$. $K$ and $\bar R$ are increasing in $\sigma e^{\max f}$ and the masses do not depend on $a_{\max}$, so $\bar W$ is increasing as well. A smaller $a_{\max}$ thus means a smaller range of $\alpha$ and a smaller $W$. Dividing \eqref{eq:V} and \eqref{eq:F} by $\delta$ shows that only $\varrho$ matters.
+\end{proof}
+
+\section{Computer-assisted steps}\label{app:B}
+
+Three kinds of statements rely on a computer; all use interval arithmetic with outward rounding.
+
+\paragraph{Parameters.} In all economies $\delta=1$.
+
+\begin{itemize}
+\item Proposition~\ref{pro:3}: $\gamma=\frac12$, $r=0$, masses $(1400,761,1343,306)$ on each side, $\ln C_{11}=462$, $\ln C_{13}=87.6$, $\ln C_{23}=244.1$, $\ln C_{24}=51.8$, $\theta_{11}=\theta_{23}=\theta_{24}=1/4.9$, $\theta_{13}=1$, and $\ln C_{ij}=-30$, $\theta_{ij}=\frac12$ for all other pairs, with $\ln\sigma=5.0011$. Reading (a) subtracts $462$ from every $\ln C_{ij}$ and adds it to $\ln\sigma$. Reading (b) divides every $C_{ij}$ by $16$, multiplies $\sigma$ by $16$ and caps acceptance probabilities at one.
+\item $H=7$: $\gamma=\frac12$, $r=.2$, $21$ types on each side. For unlike pairs $A(T)=\min\{1,e^{196-T}\}$ for $T\le200$ and $A(T)=e^{-4-7(T-200)}$ above; for like pairs $T$ is replaced by $T-3$. The hazard rate is zero below $196$, and all thresholds at the steady states exceed $196$.
+\item Pareto: $\gamma=.95$ for side $X$, $r=0$, $\rho=870$, masses $(2.68639,1.70914)$ on side $X$ and $(2.50302,1)$ on side $Y$, and $\ln(\rho c_{ij})$ equal to $170.509729$, $154.765638$ in the first row and $142.429014$, $21.987241$ in the second, rows referring to $X$.
+\end{itemize}
+
+\paragraph{Steady states.} For Proposition~\ref{pro:3} and the Pareto economy we apply the Krawczyk operator to the full steady-state system, nine and eight equations, in boxes of half-width $10^{-25}$ around approximate solutions. In each box the operator maps the box into its interior, which proves that it contains exactly one solution. The three boxes of each economy are disjoint. All acceptance probabilities at these solutions are verified to be below one; in reading (b) of Proposition~\ref{pro:3} the largest is $.99989$. For the economy with $21$ types, $G_0$ is evaluated in interval arithmetic at $99.9$, $100.01$, $100.05$ and $100.2$, where it equals about $66{,}972$, $107{,}212$, $105{,}312$ and $118{,}668$.
+
+\paragraph{Corollary~\ref{cor:3}.} For fixed decimal $\nu,\tau,W^*$ the leading minors of $\mathcal N$ are bounded below by zero on a partition of $[0,\bar\alpha_0]$. At $\alpha=0$, $m=1$.
+
+\paragraph{Section~\ref{sec:6}.} The interval $r/\delta\in[0,2]$ is partitioned; on each cell the inversion, $\bar W$ and the minors of $\mathcal N$ are computed in interval arithmetic at the largest $a_{\max}$, and Lemma~\ref{lem:1} covers smaller values. Positive definiteness of the upper left block of $\mathcal N$ is condition (U) with the $\nu$ of that cell, which by Theorem~\ref{thm:1} gives the statement for quadratic meetings.
+
+\paragraph{Section~\ref{sec:7}.} The threshold $.66$ is verified in the same way, with $W=\frac{.45}{.038}\,m(.66)$, the largest value $W$ can take when no realized acceptance probability exceeds $.66$.
+
+\paragraph{Figures and simulations.} Figures~\ref{fig:mult} and~\ref{fig:region} and the random starting points in Section~\ref{sec:6} are floating-point computations and are not part of any proof.
+
+\section{Redrawn shocks}\label{app:C}
+
+This appendix treats a reduced transferable-utility model in which shocks are redrawn, a feature taken from \citet{GJR2017}. It leaves out home production, labor supply and the other elements of their household model, and does not cover that model.
+
+The match-specific shock is redrawn at rate $\delta$ and a couple separates when it falls below a threshold $t$, with $T=t+\delta S$, $(r+\delta)S=S_0(t)$ and survival probability $a(t)$, where $S_0(t)=\int_t^\infty a$ and $h_0=-a'/a$. In units $\delta=1$ the model has the form of Section~\ref{sec:2} with $A=a/(1-a)$ and
+\[c=\frac{1-a}{r+1-a},\qquad h=h_0(t)\frac{1+r}{(1-a)(1+r-a)},\qquad m=S\,\frac{1-a}a .\]
+Here $\varrho=1$, because discounting enters through $S$ and $c$. Theorem~\ref{thm:1}, Proposition~\ref{pro:1} and Theorem~\ref{thm:2} apply to this reduced model whenever their hypotheses hold for these functions. The option value of a new draw means that $T\ge0$ does not bound acceptance usefully, so there is no analogue of Corollary~\ref{cor:2} in primitives. For logistic shocks and $\gamma=\frac12$ the test of Proposition~\ref{pro:1} covers steady states in which no pair accepts with probability above $.740$ for $r/\delta=0$, $.779$ for $.2$, and $.796$ for $.5$, $1$ and $2$ (floating-point computation).
+\end{document}

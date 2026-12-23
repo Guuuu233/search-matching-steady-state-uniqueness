@@ -1,0 +1,16 @@
+certify_examples exit=0 output=same
+certify_cor3 exit=0 output=same
+certify_application exit=0 output=same
+certify_labor exit=0 output=same
+redraw_thresholds exit=0 output=same
+check_tables exit=0 output=same
+check_prop1_extension exit=0 output=same
+test_failure_modes exit=0 output=same
+check_general_theorem2 exit=0 output=same
+application_table exit=0 output=same
+check_census_inputs exit=0 output=same
+make_figures exit=0
+figure_data_same exit=0
+figure_copy exit=0
+pdf_aside exit=0
+latex exit=0

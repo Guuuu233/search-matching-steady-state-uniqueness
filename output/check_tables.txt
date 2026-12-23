@@ -1,0 +1,15 @@
+H*(rho_): r/d=0 5.0000 r/d=0.2 4.6240 r/d=0.5 4.1596 r/d=1 3.6050
+Table 1
+  r/d=0    abar(.5)=0.93955 -> 0.939   f/s=2.7436 -> 2.74   abar(.3)=0.90838 -> 0.908
+  r/d=0.2  abar(.5)=0.91275 -> 0.912   f/s=2.3477 -> 2.34   abar(.3)=0.87912 -> 0.879
+  r/d=0.5  abar(.5)=0.87554 -> 0.875   f/s=1.9509 -> 1.95   abar(.3)=0.83959 -> 0.839
+  r/d=1    abar(.5)=0.82206 -> 0.822   f/s=1.5304 -> 1.53   abar(.3)=0.78421 -> 0.784
+  r/d=2    abar(.5)=0.74010 -> 0.740   f/s=1.0465 -> 1.04   abar(.3)=0.70143 -> 0.701
+Table 2
+  I   converged=True single: all 6.46%, type 4 71.9%; type 4 in pool 89.4%; w_2=11.02 w_3=38.25
+  II  converged=True single: all 4.28%, type 4 44.3%; type 4 in pool 83.0%; w_2=10.78 w_3=38.61
+  III converged=True single: all 2.68%, type 4 23.9%; type 4 in pool 71.7%; w_2=10.49 w_3=39.03
+H=7 economy
+  w=99.9971 single 0.230%, meetings per match duration 12329
+  w=100.0247 single 0.253%, meetings per match duration 13571
+  w=100.1039 single 0.319%, meetings per match duration 17083

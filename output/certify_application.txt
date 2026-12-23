@@ -1,0 +1,5 @@
+incl. widowed: every amax<=.30 and every r/delta in [0,2]: VERIFIED (51 subintervals; static acceptance <= 0.7928)
+excl. widowed: every amax<=.30 and every r/delta in [0,2]: VERIFIED (77 subintervals; static acceptance <= 0.8341)
+incl. widowed: every amax<=.40 and every r/delta in [1.29,2]: VERIFIED (32 subintervals; static acceptance <= 0.6471)
+excl. widowed: every amax<=.40 and every r/delta in [1.29,2]: VERIFIED (39 subintervals; static acceptance <= 0.6754)
+ALL VERIFIED

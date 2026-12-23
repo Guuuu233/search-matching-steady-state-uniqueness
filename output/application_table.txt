@@ -1,0 +1,41 @@
+delta = marriages / stock of couples = 0.0368 a year
+r=0.05 (r/delta=1.36), singles incl. widowed
+  amax  women met per man-year  max static prob.  W here  bound on W anywhere  Cor.2 (quadratic)  Cor.3 (sqrt(UV))  steady states found
+  0.02    8.85  0.044  0.59  1.95  yes  yes  1 (22/25 converged)
+  0.05    3.54  0.107  0.59  2.00  yes  yes  1 (22/25 converged)
+  0.10    1.77  0.205  0.60  2.08  yes  yes  1 (21/25 converged)
+  0.20    0.88  0.377  0.61  2.27  yes  yes  1 (23/25 converged)
+  0.30    0.59  0.520  0.63  2.51  yes  yes  1 (20/25 converged)
+  0.40    0.44  0.640  0.65  2.80  yes  yes  1 (22/25 converged)
+  0.50    0.35  0.740  0.68  3.18  yes  no   1 (23/25 converged)
+  0.60    0.29  0.823  0.71  3.70  no   no   1 (22/25 converged)
+r=0.05 (r/delta=1.36), singles excl. widowed
+  amax  women met per man-year  max static prob.  W here  bound on W anywhere  Cor.2 (quadratic)  Cor.3 (sqrt(UV))  steady states found
+  0.02    8.63  0.049  0.70  2.01  yes  yes  1 (20/25 converged)
+  0.05    3.45  0.118  0.70  2.05  yes  yes  1 (23/25 converged)
+  0.10    1.73  0.223  0.71  2.13  yes  yes  1 (22/25 converged)
+  0.20    0.86  0.403  0.73  2.31  yes  yes  1 (23/25 converged)
+  0.30    0.58  0.549  0.76  2.52  yes  yes  1 (22/25 converged)
+  0.40    0.43  0.668  0.78  2.79  yes  yes  1 (21/25 converged)
+  0.50    0.35  0.765  0.82  3.13  yes  no   1 (21/25 converged)
+  0.60    0.29  0.843  0.86  3.59  no   no   1 (19/25 converged)
+r=0.02 (r/delta=0.54), singles incl. widowed
+  amax  women met per man-year  max static prob.  W here  bound on W anywhere  Cor.2 (quadratic)  Cor.3 (sqrt(UV))  steady states found
+  0.02    8.85  0.066  0.89  2.97  yes  yes  1 (21/25 converged)
+  0.05    3.54  0.157  0.90  3.04  yes  yes  1 (22/25 converged)
+  0.10    1.77  0.288  0.91  3.16  yes  yes  1 (22/25 converged)
+  0.20    0.88  0.491  0.94  3.44  yes  yes  1 (21/25 converged)
+  0.30    0.59  0.639  0.97  3.77  yes  yes  1 (20/25 converged)
+  0.40    0.44  0.749  1.00  4.19  yes  yes  1 (21/25 converged)
+  0.50    0.35  0.832  1.04  4.73  yes  no   1 (24/25 converged)
+  0.60    0.29  0.895  1.09  5.46  no   no   1 (23/25 converged)
+r=0.02 (r/delta=0.54), singles excl. widowed
+  amax  women met per man-year  max static prob.  W here  bound on W anywhere  Cor.2 (quadratic)  Cor.3 (sqrt(UV))  steady states found
+  0.02    8.63  0.077  1.07  3.05  yes  yes  1 (22/25 converged)
+  0.05    3.45  0.179  1.08  3.11  yes  yes  1 (22/25 converged)
+  0.10    1.73  0.321  1.09  3.22  yes  yes  1 (21/25 converged)
+  0.20    0.86  0.533  1.12  3.48  yes  yes  1 (22/25 converged)
+  0.30    0.58  0.679  1.16  3.78  yes  yes  1 (23/25 converged)
+  0.40    0.43  0.783  1.20  4.16  yes  yes  1 (19/25 converged)
+  0.50    0.35  0.858  1.25  4.64  yes  no   1 (24/25 converged)
+  0.60    0.29  0.913  1.31  5.30  no   no   1 (23/25 converged)
