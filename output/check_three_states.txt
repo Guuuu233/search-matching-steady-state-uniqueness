@@ -1,0 +1,4 @@
+largest ln(rho C): 1.16847e+9; hazard rates 5.8284 and 1
+state 0: relative residuals below 1e-14: True; share of singles 0.000215; largest |ln u - ln u0| 0.00000
+state 1: relative residuals below 1e-14: True; share of singles 0.000215; largest |ln u - ln u0| 0.00368
+state 2: relative residuals below 1e-14: True; share of singles 0.000215; largest |ln u - ln u0| 0.00368

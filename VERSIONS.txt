@@ -1,7 +1,7 @@
-Paper and package: version 1.0.0, December 2026
+Paper and package: version 2.0.0, December 2026
 
 Software used for the stored outputs and the reference rerun
-Programs:  CPython 3.13.18, NumPy 2.5.3, SciPy 1.18.1, mpmath 1.3.0
+Programs:  CPython 3.13.18, NumPy 2.5.3, SciPy 1.18.1, mpmath 1.3.0, python-flint 0.9.0 (FLINT 3.6.0)
 Figures:   Matplotlib 3.11.2
 Census:    xlrd 2.0.2, openpyxl 3.1.5
 Paper:     pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian), latexmk 4.83

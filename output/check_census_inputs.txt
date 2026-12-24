@@ -1,6 +1,11 @@
-couples (husband,wife): none,none 28799; none,BA 8273; BA,none 6446; BA,BA 19673; reported one-only total 14720
-men incl. widowed no BA 30562, BA 12512 (total column 43074)
-men excl. widowed no BA 27739, BA 11630 (total column 39370)
-women incl. widowed no BA 33162, BA 16089 (total column 49253)
-women excl. widowed no BA 24163, BA 13610 (total column 37775)
-women married in the last year: 2322727
+couples, thousands: neither 28799, wife only 8273, husband only 6446, both 19673; sum 63191
+  published number with exactly one graduate: 14720 (by subtraction 14719)
+men   incl. widowed, thousands: total 43074, BA or more 12512, no BA = total minus BA 30562   (sum of the lower categories 30562)
+women incl. widowed, thousands: total 49253, BA or more 16089, no BA = total minus BA 33164   (sum of the lower categories 33162)
+men   excl. widowed, thousands: total 39370, BA or more 11630, no BA = total minus BA 27740   (sum of the lower categories 27739)
+women excl. widowed, thousands: total 37775, BA or more 13610, no BA = total minus BA 24165   (sum of the lower categories 24163)
+women married in the last year: 2322727; separation rate 0.036757 a year
+same numbers as in certify_application.py: True
+same numbers as in certify_marriage.py: True
+same numbers as in application_table.py (marriages): True
+ALL INPUTS AGREE

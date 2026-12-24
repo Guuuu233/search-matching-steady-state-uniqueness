@@ -1,0 +1,1 @@
+incl a_max in [0.44,0.62], r/delta in [1.2,2]: VERIFIED | parameter cells 1742 | boxes 90467 | slope of ln G at least 1.717e-02

@@ -40,7 +40,7 @@ def need(ok,what):                         # explicit check, active also under p
     if not ok: raise SystemExit('CHECK FAILED: '+what)
 def rep(name,ok):
     global OK;OK&=bool(ok);print('  %-78s %s'%(name,'VERIFIED' if ok else 'FAILED'))
-# ---------- 1. four types, constant returns (Proposition 3)
+# ---------- 1. four types, constant returns (Proposition 4)
 print('1. constant-returns example, one population of 4 types, gamma=1/2, r=0, delta=1')
 f=[[None]*4 for _ in range(4)];g=iv.mpf(10)/49;F0=[[g,'.5','1','.5'],['.5','.5',g,g],['1',g,'.5','.5'],['.5',g,'.5','.5']]
 f=[[a if not isinstance(a,str) else q(a) for a in r] for r in F0]
@@ -67,7 +67,7 @@ for X in boxes:
     w=[iv.exp(X[4+i]) for i in range(4)];mx.append(max((q(C[i][j])-(w[i]+w[j])/f[i][j]).b for i in range(4) for j in range(4)))
     rep('all thresholds positive; largest ln A at this steady state = %s < ln 16 = 2.7725887'%mp.nstr(mpf(mx[-1]),8),mx[-1]<iv.log(iv.mpf(16)).a)
 print('  (a) scale by e^-462: every A_ij(T)<=1 for T>=0; ln(sigma)=467.0011.  (b) scale by 1/16 and cap at 1: sigma=16e^5.0011=%s'%mp.nstr(mpf((16*iv.exp(q('5.0011'))).mid),7))
-hz=[1/f[i][j] for i in range(4) for j in range(4)];rep('hazard ratio %s < 5 = H*(1): (a) has a unique steady state for every rho under quadratic meetings (Cor. 1)'%mp.nstr(mpf((max(hz,key=lambda t:t.a)/min(hz,key=lambda t:t.a)).b),6),max(hz,key=lambda t:t.a).b<(5*min(hz,key=lambda t:t.a)).a)
+hz=[1/f[i][j] for i in range(4) for j in range(4)];rep('hazard ratio %s < 5 < (25+4 sqrt 34)/9: (a) has a unique steady state for every rho under quadratic meetings (Theorem 3)'%mp.nstr(mpf((max(hz,key=lambda t:t.a)/min(hz,key=lambda t:t.a)).b),6),max(hz,key=lambda t:t.a).b<(5*min(hz,key=lambda t:t.a)).a)
 E=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'example_crs.json')));rep('parameters agree with example_crs.json',E['mass']==l and all(E['traded_pairs'][k]['ln_c']==float(C[int(k[0])-1][int(k[2])-1]) for k in E['traded_pairs']))
 # ---------- 2. symmetric example, hazard in {1,7} (Proposition 2), quadratic meetings, r/delta=.2
 print('2. 21 symmetric types, hazard 1 below 200 and 7 above, F=3, r/delta=.2, probabilities scaled by e^-4 and capped at 1 (T<=196)')

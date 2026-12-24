@@ -1,5 +1,5 @@
 """Interval certificate for the marriage-market illustration.   python3 -I certify_application.py [pool amax r/delta_low r/delta_high]   (no arguments: all claims)
-Statement verified: for BOTH pools of singles, for EVERY r/delta in the stated interval and EVERY amax in (0,A], the calibrated economy
+Statement verified (Proposition 5, a_max<=.30, and the remark on .40): for BOTH pools of singles, for EVERY r/delta in the stated interval and EVERY amax in (0,A], the calibrated economy
 (gamma=1/2, logistic shocks, meetings sigma*sqrt(UV)) has exactly one steady state.
 Only one value amax=A has to be checked: w, max f, sigma*exp(max f) are increasing in amax (Lemma 1 in the paper).
 After dividing by delta the economy depends on (r,delta) only through varrho=1+r/delta.  All arithmetic below is interval arithmetic (mpmath iv);

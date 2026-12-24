@@ -1,0 +1,10 @@
+1. smallest E/(v^2+P^2) over 1000000 points, at H* and at 1.02 H*
+  t=2    H*=5.3693  as expected
+  t=2.4  H*=5.1267  as expected
+  t=3    H*=4.7913  as expected
+  t=4    H*=4.3290  as expected
+  t=6    H*=3.6880  as expected
+  t=20   H*=2.2887  as expected
+2. identities before (A8): largest error below 1e-11: True
+3. (A13) with t=2, L=30, eps=.05, kappa=.01, lambda=2e-4: 0.857 <= 0.615 is false
+ALL AS EXPECTED

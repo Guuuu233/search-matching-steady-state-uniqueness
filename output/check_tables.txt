@@ -1,5 +1,6 @@
-H*(rho_): r/d=0 5.0000 r/d=0.2 4.6240 r/d=0.5 4.1596 r/d=1 3.6050
-Table 1
+hazard ratios with equal multipliers: r/d=0 5.0000 r/d=0.2 4.6240 r/d=0.5 4.1596 r/d=1 3.6050 r/d=2 2.9594
+H*(rho_), Theorem 3:                  r/d=0 5.3693 r/d=0.2 5.1267 r/d=0.5 4.7913 r/d=1 4.3290 r/d=2 3.6880
+Table 1, thresholds of Corollary 2 (gamma=.5 and .3)
   r/d=0    abar(.5)=0.93955 -> 0.939   f/s=2.7436 -> 2.74   abar(.3)=0.90838 -> 0.908
   r/d=0.2  abar(.5)=0.91275 -> 0.912   f/s=2.3477 -> 2.34   abar(.3)=0.87912 -> 0.879
   r/d=0.5  abar(.5)=0.87554 -> 0.875   f/s=1.9509 -> 1.95   abar(.3)=0.83959 -> 0.839

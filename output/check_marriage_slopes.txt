@@ -1,0 +1,12 @@
+incl a_max=0.60 r/delta=0.10 ln(rho/rho0)=-0.6  slope 0.769  agrees
+incl a_max=0.60 r/delta=0.10 ln(rho/rho0)= 0.0  slope 0.769  agrees
+incl a_max=0.60 r/delta=0.10 ln(rho/rho0)= 1.0  slope 0.782  agrees
+incl a_max=0.45 r/delta=1.35 ln(rho/rho0)=-0.6  slope 0.734  agrees
+incl a_max=0.45 r/delta=1.35 ln(rho/rho0)= 0.0  slope 0.724  agrees
+incl a_max=0.45 r/delta=1.35 ln(rho/rho0)= 1.0  slope 0.725  agrees
+excl a_max=0.50 r/delta=0.02 ln(rho/rho0)=-0.6  slope 0.771  agrees
+excl a_max=0.50 r/delta=0.02 ln(rho/rho0)= 0.0  slope 0.778  agrees
+excl a_max=0.50 r/delta=0.02 ln(rho/rho0)= 1.0  slope 0.797  agrees
+excl a_max=0.56 r/delta=1.00 ln(rho/rho0)=-0.6  slope 0.729  agrees
+excl a_max=0.56 r/delta=1.00 ln(rho/rho0)= 0.0  slope 0.726  agrees
+excl a_max=0.56 r/delta=1.00 ln(rho/rho0)= 1.0  slope 0.736  agrees

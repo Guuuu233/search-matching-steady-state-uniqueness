@@ -1,5 +1,5 @@
 """Section 7: U=V, gamma=1/2, logistic shocks, job-finding rate .45, separation .034, discount .004 a month.
-Theorem 2 applies at any steady state in which no realised acceptance probability exceeds .66 (interval arithmetic)."""
+Theorem 5 applies at any steady state in which no realised acceptance probability exceeds .66 (interval arithmetic)."""
 import os,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from mpmath import iv,mpf,mp

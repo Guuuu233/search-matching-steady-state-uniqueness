@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "When Is the Steady State of a Search-and-Matching Market Unique?"
 type: software
-version: 1.0.0
-date-released: 2026-12-23
+version: 2.0.0
+date-released: 2026-12-24
 authors:
   - name: "Dawei Liu"
     affiliation: "Shanxi Normal University"
@@ -18,7 +18,7 @@ keywords:
 abstract: >-
   Sufficient conditions for a unique steady state in random-search matching markets with transferable
   utility, two-sided heterogeneity and match-specific shocks, under quadratic and constant-returns meeting
-  technologies; examples with at least three steady states; an illustration calibrated to U.S. marriage data.
+  technologies; economies with at least three steady states below the natural critical ratio of hazard rates; an illustration calibrated to U.S. marriage data.
   Produced with substantial participation of AI systems (see AI_DISCLOSURE.md); not peer reviewed.
 preferred-citation:
   type: article

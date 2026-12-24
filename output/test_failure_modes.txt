@@ -1,9 +1,17 @@
-certify_labor, as is                               exit 0  as expected  | VERIFIED
-certify_labor, cap .66 replaced by .72             exit 1  as expected  | FAILED
-certify_application, amax .50 (not certifiable)    exit 1  as expected  | NOT ALL VERIFIED
-certify_application, W used below its bound        exit 1  as expected  | NOT ALL VERIFIED
-certify_application, false R bound, python -O      exit 1  as expected  | CHECK FAILED: R bound
-certify_cor3, W* raised by 1 percent               exit 1  as expected  | NOT ALL VERIFIED
-certify_examples, sigma moved outside the range    exit 1  as expected  | SOME CHECK FAILED
-certify_examples, wrong ordering of G0 values      exit 1  as expected  | SOME CHECK FAILED
+certify_labor, as is                                         exit 0  as expected  | VERIFIED
+certify_labor, cap .66 replaced by .72                       exit 1  as expected  | FAILED
+certify_application, amax .50 (not certifiable)              exit 1  as expected  | NOT ALL VERIFIED
+certify_application, W used below its bound                  exit 1  as expected  | NOT ALL VERIFIED
+certify_application, false R bound, python -O                exit 1  as expected  | CHECK FAILED: R bound
+certify_cor3, W* raised by 1 percent                         exit 1  as expected  | NOT ALL VERIFIED
+certify_examples, sigma moved outside the range              exit 1  as expected  | SOME CHECK FAILED
+certify_examples, wrong ordering of G0 values                exit 1  as expected  | SOME CHECK FAILED
+certify_logistic, abar .970 replaced by .975                 exit 1  as expected  | 5 thresholds and 40 cells: 1 FAILED
+certify_logistic, output bound 3.47 replaced by 3.48         exit 1  as expected  | 5 thresholds and 40 cells: 1 FAILED
+certify_marriage, one small block                            exit 0  as expected  | incl a_max in [0.4,0.405], r/delta in [1,1.05]: VERIFIED | parameter c
+certify_marriage, a_max .68 (beyond the thresholds)          exit 1  as expected  | incl a_max in [0.68,0.681], r/delta in [1,1.01]: NOT VERIFIED (16384 c
+certify_marriage, slope test made false                      exit 1  as expected  | incl a_max in [0.4,0.4001], r/delta in [1,1.001]: NOT VERIFIED (8 cell
+certify_three_states, H above 3+2 sqrt 2                     exit 1  as expected  | H is not below 3+2 sqrt 2
+certify_three_states, flows changed after state 1 was found  exit 1  as expected  | NOT CERTIFIED
+run_marriage, a block that is not verified                   exit 1  as expected  | 39 of 40 blocks verified: NOT ALL VERIFIED
 ALL AS EXPECTED

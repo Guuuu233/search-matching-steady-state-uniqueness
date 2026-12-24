@@ -1,0 +1,4 @@
+random cases with a wrong bound: 0
+cases at the limits of the table of widths with correct bounds: 7 of 7
+inputs beyond a limit refused: 12 of 12
+ALL AS EXPECTED

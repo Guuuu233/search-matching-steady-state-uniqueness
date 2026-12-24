@@ -7,7 +7,7 @@
   all thresholds positive; largest ln A at this steady state = 2.0838221 < ln 16 = 2.7725887 VERIFIED
   all thresholds positive; largest ln A at this steady state = 1.5692494 < ln 16 = 2.7725887 VERIFIED
   (a) scale by e^-462: every A_ij(T)<=1 for T>=0; ln(sigma)=467.0011.  (b) scale by 1/16 and cap at 1: sigma=16e^5.0011=2377.224
-  hazard ratio 4.9 < 5 = H*(1): (a) has a unique steady state for every rho under quadratic meetings (Cor. 1) VERIFIED
+  hazard ratio 4.9 < 5 < (25+4 sqrt 34)/9: (a) has a unique steady state for every rho under quadratic meetings (Theorem 3) VERIFIED
   parameters agree with example_crs.json                                         VERIFIED
 2. 21 symmetric types, hazard 1 below 200 and 7 above, F=3, r/delta=.2, probabilities scaled by e^-4 and capped at 1 (T<=196)
   k(99.9),k(100.05) < k(100.01),k(100.2): three steady states for rho*l/2.4 in (105312.23,107212.01) VERIFIED

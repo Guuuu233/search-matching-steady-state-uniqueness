@@ -1,16 +1,25 @@
-certify_examples exit=0 output=same
-certify_cor3 exit=0 output=same
-certify_application exit=0 output=same
-certify_labor exit=0 output=same
-redraw_thresholds exit=0 output=same
-check_tables exit=0 output=same
-check_prop1_extension exit=0 output=same
-test_failure_modes exit=0 output=same
-check_general_theorem2 exit=0 output=same
-application_table exit=0 output=same
-check_census_inputs exit=0 output=same
+certify_logistic exit=0 output: verdict same, output same
+certify_three_states exit=0 output: verdict same, output same
+certify_three_states_fp exit=0 output: verdict same, output same
+certify_marriage_block exit=0 output: verdict same, output same
+certify_examples exit=0 output: verdict same, output same
+certify_cor3 exit=0 output: verdict same, output same
+certify_application exit=0 output: verdict same, output same
+certify_labor exit=0 output: verdict same, output same
+check_integer_arithmetic exit=0 output: same
+check_marriage_slopes exit=0 output: same
+test_failure_modes exit=0 output: verdict same, output same
+check_multipliers exit=0 output: same
+check_three_states exit=0 output: same
+redraw_thresholds exit=0 output: same
+check_tables exit=0 output: same
+check_prop1_extension exit=0 output: same
+check_theorem5 exit=0 output: same
+application_table exit=0 output: same
+run_marriage exit=0 output: verdict same, output same
+check_census_inputs exit=0 output: same
 make_figures exit=0
-figure_data_same exit=0
+figure_data exit=0
 figure_copy exit=0
 pdf_aside exit=0
-latex exit=0
+latex exit=0 no warnings

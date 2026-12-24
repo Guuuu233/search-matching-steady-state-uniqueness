@@ -1,0 +1,48 @@
+Table 1: thresholds for the static acceptance probability, gamma=1/2
+  r/delta=0.0  abar=.970  sup f/s < 3.47  VERIFIED
+  r/delta=0.2  abar=.953  sup f/s < 3.00  VERIFIED
+  r/delta=0.5  abar=.927  sup f/s < 2.54  VERIFIED
+  r/delta=1.0  abar=.888  sup f/s < 2.07  VERIFIED
+  r/delta=2.0  abar=.822  sup f/s < 1.52  VERIFIED
+Cells covering r/delta in [0,2]
+  [0.0000,0.0500]  abar=0.964  VERIFIED
+  [0.0500,0.1000]  abar=0.961  VERIFIED
+  [0.1000,0.1500]  abar=0.957  VERIFIED
+  [0.1500,0.2000]  abar=0.953  VERIFIED
+  [0.2000,0.2500]  abar=0.948  VERIFIED
+  [0.2500,0.3000]  abar=0.944  VERIFIED
+  [0.3000,0.3500]  abar=0.940  VERIFIED
+  [0.3500,0.4000]  abar=0.936  VERIFIED
+  [0.4000,0.4500]  abar=0.932  VERIFIED
+  [0.4500,0.5000]  abar=0.927  VERIFIED
+  [0.5000,0.5500]  abar=0.923  VERIFIED
+  [0.5500,0.6000]  abar=0.917  VERIFIED
+  [0.6000,0.6500]  abar=0.914  VERIFIED
+  [0.6500,0.7000]  abar=0.911  VERIFIED
+  [0.7000,0.7500]  abar=0.907  VERIFIED
+  [0.7500,0.8000]  abar=0.903  VERIFIED
+  [0.8000,0.8500]  abar=0.900  VERIFIED
+  [0.8500,0.9000]  abar=0.896  VERIFIED
+  [0.9000,0.9500]  abar=0.892  VERIFIED
+  [0.9500,1.0000]  abar=0.888  VERIFIED
+  [1.0000,1.0500]  abar=0.885  VERIFIED
+  [1.0500,1.1000]  abar=0.881  VERIFIED
+  [1.1000,1.1500]  abar=0.877  VERIFIED
+  [1.1500,1.2000]  abar=0.874  VERIFIED
+  [1.2000,1.2500]  abar=0.870  VERIFIED
+  [1.2500,1.3000]  abar=0.867  VERIFIED
+  [1.3000,1.3500]  abar=0.863  VERIFIED
+  [1.3500,1.4000]  abar=0.860  VERIFIED
+  [1.4000,1.4500]  abar=0.857  VERIFIED
+  [1.4500,1.5000]  abar=0.853  VERIFIED
+  [1.5000,1.5500]  abar=0.850  VERIFIED
+  [1.5500,1.6000]  abar=0.847  VERIFIED
+  [1.6000,1.6500]  abar=0.844  VERIFIED
+  [1.6500,1.7000]  abar=0.841  VERIFIED
+  [1.7000,1.7500]  abar=0.837  VERIFIED
+  [1.7500,1.8000]  abar=0.834  VERIFIED
+  [1.8000,1.8500]  abar=0.831  VERIFIED
+  [1.8500,1.9000]  abar=0.828  VERIFIED
+  [1.9000,1.9500]  abar=0.826  VERIFIED
+  [1.9500,2.0000]  abar=0.822  VERIFIED
+5 thresholds and 40 cells: ALL VERIFIED

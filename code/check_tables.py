@@ -1,10 +1,12 @@
-"""Entries of the paper that follow from closed forms: H*, Table 1, Table 2, magnitudes in Section 4, discount rates in Section 6.
+"""Entries of the paper that follow from closed forms: H*, Table 1 (Corollary 2), Table 2, magnitudes in Section 4, discount rates in Section 6.
 Floating point.  python3 -I check_tables.py"""
 import json,math,os
 import numpy as np
 from scipy.optimize import brentq,root
 L=math.log
-print('H*(rho_):',*['r/d=%s %.4f'%(a,(2*(1+a)+1+2*math.sqrt(1+a))/(2*(1+a)+1-2*math.sqrt(1+a))) for a in (0,.2,.5,1)])
+print('hazard ratios with equal multipliers:',*['r/d=%s %.4f'%(a,(2*(1+a)+1+2*math.sqrt(1+a))/(2*(1+a)+1-2*math.sqrt(1+a))) for a in (0,.2,.5,1,2)])
+qq=lambda v:2*math.sqrt(2*v)/(1+2*v)
+print('H*(rho_), Theorem 3:                 ',*['r/d=%s %.4f'%(a,(qq(1+a)+math.sqrt(1+qq(1+a)**2))**2) for a in (0,.2,.5,1,2)])
 # Table 1. Logistic shocks, s=1: h=1-a, m=-ln(1-a)/a. (U) holds up to abar for some nu.
 def abar(vr,g2,N=4001):
     a=np.linspace(1e-9,.97,N);h=1-a;m=-np.log(1-a)/a;k=h*m
@@ -15,7 +17,7 @@ def abar(vr,g2,N=4001):
         f=lambda x:(lambda H,M:4*(nu-M/4)*(vr*H-g2/(4*M))-(vr-.5+nu*H)**2)(1-x,-L(1-x)/x)
         return brentq(f,a[i-1],a[i]) if f(a[i-1])>0>f(a[i]) else a[i-1]
     c=max(np.linspace(.3,6,1500),key=ok);return max(ok(n) for n in np.linspace(c-.006,c+.006,601))
-print('Table 1');floor=lambda x,n:math.floor(x*10**n)/10**n
+print('Table 1, thresholds of Corollary 2 (gamma=.5 and .3)');floor=lambda x,n:math.floor(x*10**n)/10**n
 for r in (0,.2,.5,1,2):
     x,y=abar(1+r,0),abar(1+r,.16);print('  r/d=%-4s abar(.5)=%.5f -> %.3f   f/s=%.4f -> %.2f   abar(.3)=%.5f -> %.3f'%(r,x,floor(x,3),L(x/(1-x)),floor(L(x/(1-x)),2),y,floor(y,3)))
 # Table 2

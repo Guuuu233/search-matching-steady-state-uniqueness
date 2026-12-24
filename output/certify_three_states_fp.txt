@@ -1,0 +1,7 @@
+types 1219, listed pairs 2324, hazard rates 1 and H = 14571/2500 < 3+2 sqrt 2, r = 0
+  eta < 1e-25, contraction factor < 0.0001: exactly one steady state in the ball
+  eta < 1e-25, contraction factor < 0.0001: exactly one steady state in the ball
+states 0 and 1: ln u differs by more than 0.0036 for some type
+states 0 and 2: ln u differs by more than 0.0036 for some type
+states 1 and 2: ln u differs by more than 0.0036 for some type
+CERTIFIED: 3 distinct steady states

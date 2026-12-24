@@ -38,4 +38,5 @@ tables on singles cover ages 25 and over.
 **Separation rate.** In steady state, separations equal marriages: 2,322,727 divided by 63,191 thousand
 couples, or .0368 a year.
 
-`python3 -I code/check_census_inputs.py DIR` recomputes these inputs from the four files in DIR.
+`python3 -I code/check_census_inputs.py DIR` recomputes these inputs from the four files in DIR and
+checks that `certify_application.py`, `certify_marriage.py` and `application_table.py` use the same numbers.
